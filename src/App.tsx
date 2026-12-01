@@ -37,7 +37,7 @@ export const COLORS = {
     name: '세이지 그린 (Sage Green)',
     shortName: '세이지 그린',
     hex: '#5E6D58',
-    image: '/assets/images/tumbler_sage_green.png',
+    image: `${import.meta.env.BASE_URL}assets/images/tumbler_sage_green.png`,
     description: '지친 마음에 편안한 숲의 온기를 주는 대표 그린 톤. 차분한 딥 세이지 컬러와 매트한 분체 도장이 어우러집니다.',
     tone: '편안한 숲의 온기, SLOWAVE의 대표 시그니처 컬러'
   },
@@ -46,7 +46,7 @@ export const COLORS = {
     name: '오트 크림 (Oat Cream)',
     shortName: '오트 크림',
     hex: '#E3DDD0',
-    image: '/assets/images/tumbler_oat_cream.png',
+    image: `${import.meta.env.BASE_URL}assets/images/tumbler_oat_cream.png`,
     description: '귀리와 리넨의 질감을 담은 따뜻한 내추럴 크림 베이지. 어떤 테이블이나 인테리어와도 부드럽게 어우러집니다.',
     tone: '자연광을 머금은 포근한 뉴트럴 톤'
   },
@@ -55,7 +55,7 @@ export const COLORS = {
     name: '어스 브라운 (Earth Brown)',
     shortName: '어스 브라운',
     hex: '#7A624E',
-    image: '/assets/images/tumbler_earth_brown.png',
+    image: `${import.meta.env.BASE_URL}assets/images/tumbler_earth_brown.png`,
     description: '대지의 흙과 나무껍질처럼 안정감을 주는 묵직한 브라운. 오래 보아도 질리지 않는 깊은 차분함을 선사합니다.',
     tone: '깊은 대지의 토양과 고목을 닮은 안정감'
   }
@@ -1544,7 +1544,7 @@ export default function App() {
 
   // Standalone HTML Download Handler
   const handleDownloadStandaloneHtml = () => {
-    fetch('/slowave-single-page.html')
+    fetch(`${import.meta.env.BASE_URL}slowave-single-page.html`)
       .then((res) => res.text())
       .then((content) => {
         const blob = new Blob([content], { type: 'text/html;charset=utf-8' });
@@ -3715,7 +3715,7 @@ export default function App() {
                 <span>slowave_single_page.html 다운로드</span>
               </button>
               <a
-                href="/slowave-single-page.html"
+                href={`${import.meta.env.BASE_URL}slowave-single-page.html`}
                 target="_blank"
                 rel="noreferrer"
                 className="px-5 py-3.5 bg-white hover:bg-[#F6F1E7] border border-[#373D34]/20 text-[#373D34] text-sm font-semibold rounded-xl flex items-center gap-1.5 transition-colors"
