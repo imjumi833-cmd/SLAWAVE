@@ -1,0 +1,6 @@
+{
+  "name": "SLOWAVE — 데일리 친환경 텀블러",
+  "description": "서두르지 않는 잔잔한 파도처럼 지속되는 일상의 좋은 습관, SLOWAVE 데일리 텀블러 쇼케이스 & 친환경 라이프스타일 웹 쇼핑몰.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,2950 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SLOWAVE (슬로웨이브) — 오늘의 작은 선택, 내일의 더 나은 일상</title>
+  <meta name="description" content="서두르지 않는 잔잔한 파도처럼 지속되는 일상의 좋은 습관, SLOWAVE 데일리 텀블러 (500mL, STS 304)">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            warmCream: '#F6F1E7',
+            sageGreen: '#758870',
+            sageDark: '#5B6D56',
+            oatCream: '#E3DDD0',
+            naturalBeige: '#D7C5A7',
+            earthBrown: '#7A624E',
+            forestCharcoal: '#373D34'
+          },
+          fontFamily: {
+            serif: ['"Noto Serif KR"', 'Georgia', 'serif'],
+            sans: ['"Noto Sans KR"', '-apple-system', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts: Noto Serif KR, Noto Sans KR, Caveat & Nanum Pen Script -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Nanum+Pen+Script&family=Noto+Sans+KR:wght@300;400;500;600;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #F6F1E7;
+      color: #373D34;
+      font-family: 'Noto Sans KR', sans-serif;
+      overflow-x: hidden;
+    }
+    .break-keep {
+      word-break: keep-all;
+    }
+    input[type=range].eco-slider {
+      -webkit-appearance: none;
+      background: transparent;
+      cursor: pointer;
+    }
+    input[type=range].eco-slider:focus {
+      outline: none;
+    }
+    input[type=range].eco-slider::-webkit-slider-runnable-track {
+      background: #D7C5A7;
+      height: 8px;
+      border-radius: 9999px;
+    }
+    input[type=range].eco-slider::-moz-range-track {
+      background: #D7C5A7;
+      height: 8px;
+      border-radius: 9999px;
+    }
+    input[type=range].eco-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      margin-top: -8px;
+      background-color: #758870;
+      height: 24px;
+      width: 24px;
+      border-radius: 50%;
+      border: 3px solid #F6F1E7;
+      box-shadow: 0 2px 6px rgba(55, 61, 52, 0.25);
+      transition: transform 0.15s ease, background-color 0.2s ease;
+    }
+    input[type=range].eco-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.15);
+      background-color: #5B6D56;
+    }
+    .scrollbar-hide::-webkit-scrollbar {
+      display: none;
+    }
+    .scrollbar-hide {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-warmCream text-forestCharcoal antialiased selection:bg-sageGreen selection:text-white">
+  <!-- Subtle 1px Outer Margin Frame Lines (Desktop Only, 15~20% Opacity) -->
+  <div aria-hidden="true" class="hidden lg:block pointer-events-none fixed inset-y-0 left-3 xl:left-7 w-px bg-sageGreen/20 z-10"></div>
+  <div aria-hidden="true" class="hidden lg:block pointer-events-none fixed inset-y-0 left-5 xl:left-11 w-px bg-sageGreen/15 z-10"></div>
+  <div aria-hidden="true" class="hidden lg:block pointer-events-none fixed inset-y-0 right-3 xl:right-7 w-px bg-sageGreen/20 z-10"></div>
+  <div aria-hidden="true" class="hidden lg:block pointer-events-none fixed inset-y-0 right-5 xl:right-11 w-px bg-sageGreen/15 z-10"></div>
+
+  <!-- ================= GNB Navigation ================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-warmCream/85 backdrop-blur-md border-b border-forestCharcoal/10 transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-6 h-18 flex items-center justify-between gap-8">
+      <!-- Zone 1: Brand Wordmark -->
+      <a href="#hero" class="flex items-center gap-2.5 text-xl font-bold tracking-wider font-serif text-forestCharcoal whitespace-nowrap shrink-0 group">
+        <svg class="w-6 h-6 text-sageGreen transition-transform duration-500 group-hover:rotate-12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M2 12c2.5-3 5.5-3 8 0s5.5 3 8 0 5.5-3 8 0" />
+          <path d="M2 17c2.5-3 5.5-3 8 0s5.5 3 8 0 5.5-3 8 0" opacity="0.6"/>
+        </svg>
+        <span>SLOWAVE</span>
+      </a>
+
+      <!-- Zone 2: Navigation Links -->
+      <nav class="hidden md:flex items-center gap-3.5 lg:gap-5 text-[13px] lg:text-sm font-medium text-forestCharcoal/80">
+        <a href="#concept" class="hover:text-sageGreen transition-colors whitespace-nowrap shrink-0">단정한 기술</a>
+        <a href="#colors" class="hover:text-sageGreen transition-colors whitespace-nowrap shrink-0">시그니처 컬러</a>
+        <a href="#craft" class="hover:text-sageGreen transition-colors whitespace-nowrap shrink-0">텀블러 꾸미기</a>
+        <a href="#sustainability" class="hover:text-sageGreen transition-colors whitespace-nowrap shrink-0">지속가능성 & 케어</a>
+        <a href="#refurbish" class="hover:text-sageGreen transition-colors whitespace-nowrap shrink-0">리퍼브 공방</a>
+        <a href="#reviews" class="hover:text-sageGreen transition-colors whitespace-nowrap shrink-0">일상 기록</a>
+        <a href="#location" class="hover:text-sageGreen transition-colors whitespace-nowrap shrink-0">찾아오시는 길</a>
+        <a href="#shop" class="hover:text-sageGreen transition-colors whitespace-nowrap shrink-0">제품 주문</a>
+      </nav>
+
+      <!-- Zone 3: Primary CTA -->
+      <div class="flex items-center gap-3 shrink-0">
+        <a href="#shop" class="px-5 py-2.5 text-xs md:text-sm font-medium text-white bg-sageGreen hover:bg-sageDark rounded-full transition-all duration-200 shadow-sm hover:shadow whitespace-nowrap shrink-0">
+          제품 보러가기
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= SECTION 1: HERO & GENERATIVE CANVAS ================= -->
+  <section id="hero" class="relative min-h-[92vh] pt-28 pb-16 flex items-center justify-center overflow-hidden">
+    <!-- Generative Sine Wave Canvas Background -->
+    <canvas id="waveCanvas" class="absolute inset-0 w-full h-full pointer-events-none opacity-85 z-0"></canvas>
+
+    <div class="relative z-10 max-w-6xl mx-auto px-6 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <!-- Hero Copy -->
+      <div class="lg:col-span-7 space-y-6 break-keep text-left">
+        <div class="inline-flex items-center gap-2 text-xs md:text-sm font-medium text-sageGreen tracking-widest uppercase">
+          <span class="w-2 h-2 rounded-full bg-sageGreen"></span>
+          <span>SLOWAVE Daily Tumbler · 500mL STS 304</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-[3.25rem] font-serif font-bold text-forestCharcoal leading-[1.3] tracking-tight">
+          오늘의 작은 선택,<br>
+          <span class="text-sageGreen">내일의 더 나은 일상</span>
+        </h1>
+
+        <p class="text-sm sm:text-base text-forestCharcoal/80 leading-relaxed font-light max-w-xl">
+          서두르지 않는 삶을 뜻하는 Slow와 잔잔한 물결의 Wave.<br>
+          새것을 계속 구매하도록 부추기는 소비 대신, 하나의 텀블러를 올바르게 관리하며 평생 함께하는 단정하고 정직한 습관을 제안합니다.
+        </p>
+
+        <!-- Proof Badges -->
+        <div class="pt-2 flex flex-wrap items-center gap-y-2 gap-x-6 text-xs text-forestCharcoal/70">
+          <span>식품 등급 STS 304</span>
+          <span aria-hidden="true">·</span>
+          <span>이중벽 진공 단열 (보냉 24h / 보온 12h)</span>
+          <span aria-hidden="true">·</span>
+          <span>원터치 플립 락 & 결로 방지</span>
+        </div>
+
+        <div class="flex flex-wrap gap-4">
+          <a href="#shop" class="px-7 py-3.5 bg-sageGreen hover:bg-sageDark text-white text-sm font-medium rounded-full shadow-md hover:shadow-lg transition-all duration-200">
+            데일리 텀블러 구매하기 (29,000원)
+          </a>
+          <a href="#sustainability" class="px-6 py-3.5 bg-white/70 hover:bg-white text-forestCharcoal text-sm font-medium rounded-full border border-forestCharcoal/15 transition-all duration-200">
+            연간 일회용 컵 절약량 계산
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero Visual: Real Product Photograph Showcase -->
+      <div class="lg:col-span-5 flex flex-col items-center justify-center relative">
+        <div class="relative w-full max-w-[340px] aspect-[3/4] flex items-center justify-center">
+          <!-- Background Ambient Glow -->
+          <div class="absolute w-72 h-72 rounded-full bg-naturalBeige/40 blur-3xl -z-10"></div>
+          
+          <!-- Real Product Image Showcase -->
+          <div class="relative w-64 h-[356px] rounded-2xl overflow-hidden shadow-xl border border-white/60 bg-warmCream transition-transform duration-500 hover:scale-[1.02]">
+            <img id="heroTumblerImg" src="/assets/images/tumbler_sage_green.png" alt="SLOWAVE 데일리 텀블러 세이지 그린" class="w-full h-full object-cover max-w-full transition-opacity duration-300">
+          </div>
+        </div>
+
+        <!-- Quick Color Selector Under Hero -->
+        <div class="mt-4 flex items-center gap-3 bg-white/70 backdrop-blur-sm px-4 py-2 rounded-full border border-forestCharcoal/10 shadow-sm">
+          <span class="text-xs text-forestCharcoal/70 font-medium">색상 선택:</span>
+          <button onclick="changeColor('sage')" id="hero-chip-sage" class="w-6 h-6 rounded-full bg-[#5E6D58] ring-2 ring-offset-2 ring-sageGreen transition-transform hover:scale-110" title="세이지 그린"></button>
+          <button onclick="changeColor('oat')" id="hero-chip-oat" class="w-6 h-6 rounded-full bg-[#E3DDD0] ring-1 ring-forestCharcoal/20 transition-transform hover:scale-110" title="오트 크림"></button>
+          <button onclick="changeColor('earth')" id="hero-chip-earth" class="w-6 h-6 rounded-full bg-[#7A624E] ring-1 ring-forestCharcoal/20 transition-transform hover:scale-110" title="어스 브라운"></button>
+          <span id="heroColorName" class="text-xs font-semibold text-forestCharcoal ml-1">세이지 그린</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 2: CRAFTSMANSHIP & UTILITY ================= -->
+  <section id="concept" class="py-24 bg-white/50 border-y border-forestCharcoal/10">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="max-w-2xl mx-auto text-center space-y-4 break-keep mb-16">
+        <div class="w-10 h-px bg-sageGreen/25 mx-auto"></div>
+        <span class="block text-xs font-bold text-sageGreen tracking-widest uppercase">Craftsmanship & Utility</span>
+        <h2 class="text-3xl md:text-4xl font-sans font-bold tracking-tight text-forestCharcoal">
+          일상을 지키는 단정한 기술
+        </h2>
+        <p class="text-base text-forestCharcoal/80 leading-relaxed font-light">
+          화려한 과장 대신 매일 손이 닿는 실용성과 내구성에 집중했습니다.<br class="hidden sm:inline">
+          원터치 플립 캡, 스테인리스 림, 안정적인 음각 그립 패널로 오래가는 습관을 만듭니다.
+        </p>
+      </div>
+
+      <!-- 3-Card Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Card 1: 진공 단열 & 정밀 STS 림 -->
+        <div class="bg-warmCream/90 p-8 rounded-2xl border border-forestCharcoal/10 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between break-keep">
+          <div class="space-y-4">
+            <div class="w-12 h-12 rounded-xl bg-sageGreen/10 flex items-center justify-center text-sageGreen">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold font-sans tracking-tight text-forestCharcoal">진공 단열 & 정밀 STS 림</h3>
+            <p class="text-sm text-forestCharcoal/75 leading-relaxed">
+              외벽과 내벽 사이의 완벽한 진공층이 열전도를 차단합니다. 얼음물을 담아도 외벽에 결로(이슬 맺힘)가 없어 가방이나 책상이 젖지 않으며, 상단 정밀 가공된 실버 스테인리스 림은 입술이 닿을 때 깔끔하고 위생적인 감촉을 제공합니다.
+            </p>
+          </div>
+          <div class="pt-6 mt-6 border-t border-forestCharcoal/10 flex items-center justify-between text-xs font-semibold text-sageGreen">
+            <span>보냉 최대 24시간</span>
+            <span class="text-forestCharcoal/40">|</span>
+            <span>보온 최대 12시간</span>
+          </div>
+        </div>
+
+        <!-- Card 2: 원터치 플립 리드 & 휴대성 -->
+        <div class="bg-warmCream/90 p-8 rounded-2xl border border-forestCharcoal/10 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between break-keep">
+          <div class="space-y-4">
+            <div class="w-12 h-12 rounded-xl bg-sageGreen/10 flex items-center justify-center text-sageGreen">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.2 6 3 11l7 2 2 7 8.2-14Z" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold font-sans tracking-tight text-forestCharcoal">원터치 플립 리드 & 휴대성</h3>
+            <p class="text-sm text-forestCharcoal/75 leading-relaxed">
+              차량 운전이나 보행 중에도 한 손으로 가볍게 열고 닫히는 누수 방지 락킹 플립 캡을 장착했습니다. 하루 수분 섭취에 최적화된 500mL 표준 규격(카페 톨/그란데 호환)과 약 280g 경량 무게로 어디든 함께합니다.
+            </p>
+          </div>
+          <div class="pt-6 mt-6 border-t border-forestCharcoal/10 flex items-center justify-between text-xs font-semibold text-sageGreen">
+            <span>원터치 플립 락</span>
+            <span class="text-forestCharcoal/40">|</span>
+            <span>용량 500mL · 280g</span>
+          </div>
+        </div>
+
+        <!-- Card 3: 인체공학 음각 그립 & 무광 분체 도장 -->
+        <div class="bg-warmCream/90 p-8 rounded-2xl border border-forestCharcoal/10 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between break-keep">
+          <div class="space-y-4">
+            <div class="w-12 h-12 rounded-xl bg-sageGreen/10 flex items-center justify-center text-sageGreen">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold font-sans tracking-tight text-forestCharcoal">인체공학 음각 그립 패널</h3>
+            <p class="text-sm text-forestCharcoal/75 leading-relaxed">
+              텀블러 중앙에 유려하게 가공된 아치형 음각 패널이 손가락을 자연스럽게 지지하여 쥐었을 때 미끄러짐을 방지합니다. 지문과 스크래치에 강한 천연 스톤웨어 감성 무광 분체 도장으로 10년이 지나도 질리지 않는 촉감을 유지합니다.
+            </p>
+          </div>
+          <div class="pt-6 mt-6 border-t border-forestCharcoal/10 flex items-center justify-between text-xs font-semibold text-sageGreen">
+            <span>인체공학 아치 그립</span>
+            <span class="text-forestCharcoal/40">|</span>
+            <span>스톤웨어 무광 코팅</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 3: INTERACTIVE COLOR COLLECTION ================= -->
+  <section id="colors" class="py-24">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Left: Real Product Rendering Viewport with 0.3s Opacity Transition -->
+        <div class="lg:col-span-6 flex flex-col items-center justify-center bg-white/60 p-8 sm:p-12 rounded-3xl border border-forestCharcoal/10 shadow-sm">
+          <div class="relative w-full max-w-[340px] aspect-[3/4] rounded-2xl overflow-hidden shadow-xl border border-white/60 bg-warmCream">
+            <img id="colorPreviewTumblerImg" src="/assets/images/tumbler_sage_green.png" alt="SLOWAVE 데일리 텀블러 세이지 그린" class="w-full h-full object-cover max-w-full transition-opacity duration-300">
+          </div>
+          <div class="mt-4 text-xs text-forestCharcoal/60">
+            * 자연광 아래 원목 코스터에 놓인 실물 렌더링 스튜디오 컷
+          </div>
+        </div>
+
+        <!-- Right: Color Palette Cards & Story -->
+        <div class="lg:col-span-6 space-y-6 break-keep">
+          <div>
+            <div class="flex items-center gap-2.5">
+              <span class="w-7 h-px bg-sageGreen/25 shrink-0"></span>
+              <span class="text-xs font-bold text-sageGreen tracking-widest uppercase">Color Collection</span>
+            </div>
+            <h2 class="text-3xl font-sans font-bold tracking-tight text-forestCharcoal mt-1">자연의 숨결을 닮은 3가지 컬러</h2>
+            <p class="text-sm text-forestCharcoal/80 mt-2">
+              인위적인 원색이나 쉽게 질리는 형광빛을 배제하고, 자연광 아래에서 가장 편안한 3가지 내추럴 톤을 선별했습니다.
+            </p>
+          </div>
+
+          <!-- Color Option Cards -->
+          <div class="space-y-3">
+            <!-- Option 1: Sage Green -->
+            <button onclick="changeColor('sage')" id="btn-sage" class="color-select-card w-full text-left p-4 rounded-xl border-2 border-sageGreen bg-white/80 transition-all flex items-start gap-4 shadow-sm">
+              <span class="w-10 h-10 rounded-full bg-[#5E6D58] shrink-0 shadow-inner mt-0.5 border-2 border-white"></span>
+              <div class="flex-1">
+                <div class="flex items-center justify-between">
+                  <h4 class="font-bold text-forestCharcoal text-base">세이지 그린 (Sage Green)</h4>
+                  <span class="text-xs font-mono text-sageDark font-semibold">#5E6D58</span>
+                </div>
+                <p class="text-xs text-forestCharcoal/75 mt-1">
+                  지친 마음에 편안한 숲의 온기를 주는 대표 그린 톤. 차분한 딥 세이지 컬러와 매트한 분체 도장이 어우러집니다.
+                </p>
+              </div>
+            </button>
+
+            <!-- Option 2: Oat Cream -->
+            <button onclick="changeColor('oat')" id="btn-oat" class="color-select-card w-full text-left p-4 rounded-xl border border-forestCharcoal/15 bg-white/40 hover:bg-white/80 transition-all flex items-start gap-4">
+              <span class="w-10 h-10 rounded-full bg-[#E3DDD0] shrink-0 shadow-inner mt-0.5 border-2 border-white"></span>
+              <div class="flex-1">
+                <div class="flex items-center justify-between">
+                  <h4 class="font-bold text-forestCharcoal text-base">오트 크림 (Oat Cream)</h4>
+                  <span class="text-xs font-mono text-forestCharcoal/60 font-semibold">#E3DDD0</span>
+                </div>
+                <p class="text-xs text-forestCharcoal/75 mt-1">
+                  귀리와 리넨의 질감을 담은 따뜻한 내추럴 크림 베이지. 자연광을 머금은 패브릭처럼 어떤 공간에도 부드럽게 스며듭니다.
+                </p>
+              </div>
+            </button>
+
+            <!-- Option 3: Earth Brown -->
+            <button onclick="changeColor('earth')" id="btn-earth" class="color-select-card w-full text-left p-4 rounded-xl border border-forestCharcoal/15 bg-white/40 hover:bg-white/80 transition-all flex items-start gap-4">
+              <span class="w-10 h-10 rounded-full bg-[#7A624E] shrink-0 shadow-inner mt-0.5 border-2 border-white"></span>
+              <div class="flex-1">
+                <div class="flex items-center justify-between">
+                  <h4 class="font-bold text-forestCharcoal text-base">어스 브라운 (Earth Brown)</h4>
+                  <span class="text-xs font-mono text-forestCharcoal/60 font-semibold">#7A624E</span>
+                </div>
+                <p class="text-xs text-forestCharcoal/75 mt-1">
+                  대지의 흙과 나무껍질처럼 안정감을 주는 묵직한 브라운. 오래 보아도 질리지 않는 깊은 차분함을 선사합니다.
+                </p>
+              </div>
+            </button>
+          </div>
+
+          <div class="pt-2">
+            <a href="#shop" class="inline-flex items-center gap-2 text-sm font-semibold text-sageGreen hover:text-sageDark underline underline-offset-4">
+              <span>선택한 컬러로 주문하러 가기</span>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 3.5: CRAFT YOUR SLOWAVE STUDIO ================= -->
+  <section id="craft" class="py-24 bg-warmCream border-t border-forestCharcoal/10">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="max-w-3xl mx-auto text-center space-y-3 break-keep mb-14">
+        <div class="w-10 h-px bg-sageGreen/25 mx-auto mb-1"></div>
+        <span class="inline-flex items-center gap-1.5 text-xs font-bold text-sageGreen tracking-widest uppercase">
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
+          <span>Craft Your SLOWAVE · Bespoke Laser Studio</span>
+        </span>
+        <h2 class="text-3xl md:text-4xl font-sans font-bold tracking-tight text-forestCharcoal">
+          CRAFT YOUR SLOWAVE: 나만의 텀블러 꾸미기 스튜디오
+        </h2>
+        <p class="text-sm sm:text-base text-forestCharcoal/80 leading-relaxed font-light">
+          오래 곁에 두고 아낄 나만의 텀블러에 이름과 자연의 심볼,<br>
+          그리고 일상의 소리 파형을 정교한 레이저 각인으로 새겨보세요.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <!-- Left: Real-time Tumbler Laser Engraving Preview -->
+        <div class="lg:col-span-6 lg:sticky lg:top-24 bg-white/65 p-6 sm:p-10 rounded-3xl border border-forestCharcoal/10 shadow-sm flex flex-col items-center gap-5">
+          <div class="w-full flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div class="flex items-center gap-2">
+              <span class="font-semibold text-forestCharcoal/70">바디 컬러:</span>
+              <button type="button" onclick="changeColor('sage')" id="craft-chip-sage" class="w-5 h-5 rounded-full bg-[#5E6D58] ring-2 ring-offset-2 ring-sageGreen transition-transform hover:scale-110 cursor-pointer" title="세이지 그린"></button>
+              <button type="button" onclick="changeColor('oat')" id="craft-chip-oat" class="w-5 h-5 rounded-full bg-[#E3DDD0] ring-1 ring-forestCharcoal/20 transition-transform hover:scale-110 cursor-pointer" title="오트 크림"></button>
+              <button type="button" onclick="changeColor('earth')" id="craft-chip-earth" class="w-5 h-5 rounded-full bg-[#7A624E] ring-1 ring-forestCharcoal/20 transition-transform hover:scale-110 cursor-pointer" title="어스 브라운"></button>
+              <span id="craftColorName" class="font-semibold text-forestCharcoal ml-0.5">세이지 그린</span>
+            </div>
+            <span class="inline-flex items-center gap-1 text-[11px] text-sageDark bg-sageGreen/10 px-2.5 py-1 rounded-full font-medium">
+              <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg>
+              <span>좌우 360° 회전 · 중앙 상하 위치 조절</span>
+            </span>
+          </div>
+
+          <div id="craft3DStage" class="relative w-full max-w-[360px] aspect-[3/4] rounded-2xl overflow-hidden shadow-xl border border-white/70 bg-warmCream select-none touch-none cursor-grab" title="좌우로 드래그해 360° 회전, 중앙을 위아래로 드래그해 각인 위치를 조절하세요">
+            <!-- 360° Cylindrical Tumbler Canvas -->
+            <canvas id="craftTumblerCanvas" class="w-full h-full block pointer-events-none"></canvas>
+
+            <!-- CSS 3D Cylindrical Perspective Stage Locked to Tumbler Surface -->
+            <div id="craftPerspectiveStage" class="absolute inset-0 pointer-events-none flex items-center justify-center" style="perspective: 680px;">
+              <div class="relative w-full h-full" style="transform-style: preserve-3d;">
+                <div id="craftEngravingAnchor3D" class="absolute left-1/2 top-[59%] w-0 h-0 transition-opacity duration-150 opacity-95" style="transform-style: preserve-3d; transform: translateY(0px);"></div>
+              </div>
+            </div>
+
+            <!-- Live View Angle & 3D Studio Badge -->
+            <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between gap-2 pointer-events-none">
+              <span id="craftViewBadge" class="px-2.5 py-1 rounded-full bg-white/80 backdrop-blur-xs text-[10px] font-semibold text-forestCharcoal shadow-2xs whitespace-nowrap">정면 · 0°</span>
+              <span class="px-2.5 py-1 rounded-full bg-forestCharcoal/75 backdrop-blur-xs text-[10px] font-medium text-white whitespace-nowrap">3D 원통 곡면 각인</span>
+            </div>
+          </div>
+
+          <!-- 360° Rotation Turntable Controls Bar -->
+          <div class="w-full max-w-[360px] flex items-center justify-between gap-1 sm:gap-2 bg-warmCream p-1.5 sm:p-2 rounded-2xl border border-forestCharcoal/12">
+            <button type="button" onclick="rotateCraftBy(-36)" class="px-2 sm:px-3 py-1.5 sm:py-2 rounded-xl bg-white hover:bg-sageGreen hover:text-white border border-forestCharcoal/12 text-[11px] sm:text-xs font-semibold text-forestCharcoal flex items-center gap-0.5 sm:gap-1 transition-colors cursor-pointer whitespace-nowrap shrink-0" aria-label="왼쪽으로 회전">
+              <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+              <span>회전</span>
+            </button>
+
+            <div class="flex items-center gap-0.5 sm:gap-1 shrink-0">
+              <button type="button" id="craftPreset-0" onclick="setCraftAnglePreset(0)" class="px-2 sm:px-2.5 py-1.5 rounded-lg text-[11px] font-semibold whitespace-nowrap shrink-0 transition-all cursor-pointer bg-sageGreen text-white shadow-2xs">정면</button>
+              <button type="button" id="craftPreset-90" onclick="setCraftAnglePreset(90)" class="px-2 sm:px-2.5 py-1.5 rounded-lg text-[11px] font-semibold whitespace-nowrap shrink-0 transition-all cursor-pointer text-forestCharcoal/70 hover:bg-white hover:text-forestCharcoal">측면</button>
+              <button type="button" id="craftPreset-180" onclick="setCraftAnglePreset(180)" class="px-2 sm:px-2.5 py-1.5 rounded-lg text-[11px] font-semibold whitespace-nowrap shrink-0 transition-all cursor-pointer text-forestCharcoal/70 hover:bg-white hover:text-forestCharcoal">후면</button>
+            </div>
+
+            <button type="button" onclick="rotateCraftBy(36)" class="px-2 sm:px-3 py-1.5 sm:py-2 rounded-xl bg-white hover:bg-sageGreen hover:text-white border border-forestCharcoal/12 text-[11px] sm:text-xs font-semibold text-forestCharcoal flex items-center gap-0.5 sm:gap-1 transition-colors cursor-pointer whitespace-nowrap shrink-0" aria-label="오른쪽으로 회전">
+              <span>회전</span>
+              <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+
+          <div class="w-full flex items-center justify-between text-xs text-forestCharcoal/65 px-1">
+            <span>
+              크기 <strong id="craftScaleReadout" class="text-forestCharcoal tabular-nums">100%</strong> · 세로 위치 <strong id="craftOffsetReadout" class="text-forestCharcoal tabular-nums">0px</strong>
+            </span>
+            <button type="button" onclick="resetCraftStudio()" class="inline-flex items-center gap-1 text-xs font-medium text-forestCharcoal/70 hover:text-sageGreen transition-colors cursor-pointer">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+              <span>초기화</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right: Custom Control Panel -->
+        <div class="lg:col-span-6 bg-white/90 p-7 sm:p-8 rounded-3xl border border-forestCharcoal/12 shadow-lg space-y-6 break-keep">
+          <div class="space-y-1 pb-4 border-b border-forestCharcoal/10">
+            <span class="text-[11px] font-bold text-sageGreen uppercase tracking-wider">Laser Engraving Customizer</span>
+            <h3 class="text-2xl font-sans font-bold tracking-tight text-forestCharcoal">오직 나만의 조각을 새기다</h3>
+            <p class="text-xs text-forestCharcoal/70">무광 파우더 코팅 위에 정밀 레이저로 각인되며, 색상과 각인 위치는 좌측 프리뷰에 즉시 반영됩니다.</p>
+          </div>
+
+          <!-- 1. Text Engraving -->
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <label for="craftTextInput" class="text-sm font-bold text-forestCharcoal">1. 텍스트 각인</label>
+              <span id="craftTextCounter" class="text-[11px] text-forestCharcoal/55 tabular-nums">14 / 20자</span>
+            </div>
+            <input id="craftTextInput" type="text" maxlength="20" value="SLOWAVE HABITS" placeholder="예: SLOWAVE HABITS, 나만의 문구 (최대 20자)" class="w-full px-4 py-3 rounded-xl border border-forestCharcoal/15 bg-warmCream/50 text-sm text-forestCharcoal placeholder:text-forestCharcoal/40 focus:outline-none focus:border-sageGreen focus:bg-white transition-colors">
+
+            <div class="grid grid-cols-3 gap-2">
+              <button type="button" onclick="setCraftFont('serif')" id="craftFont-serif" class="py-2.5 px-2 rounded-xl border border-sageGreen bg-sageGreen/12 text-forestCharcoal font-bold shadow-2xs text-xs font-serif transition-all cursor-pointer">명조 / 세리프</button>
+              <button type="button" onclick="setCraftFont('sans')" id="craftFont-sans" class="py-2.5 px-2 rounded-xl border border-forestCharcoal/15 bg-white hover:bg-warmCream/60 text-forestCharcoal/75 font-medium text-xs font-sans transition-all cursor-pointer">고딕 / 산세리프</button>
+              <button type="button" onclick="setCraftFont('cursive')" id="craftFont-cursive" class="py-2.5 px-2 rounded-xl border border-forestCharcoal/15 bg-white hover:bg-warmCream/60 text-forestCharcoal/75 font-medium transition-all cursor-pointer" style="font-family: 'Caveat', 'Nanum Pen Script', cursive; font-size: 14px;">필기체 / 스크립트</button>
+            </div>
+
+            <div class="pt-1 space-y-1.5">
+              <div class="flex items-center justify-between text-xs text-forestCharcoal/75">
+                <span>각인 크기 조절 (Scale)</span>
+                <span id="craftScaleLabel" class="font-semibold text-sageDark tabular-nums">100%</span>
+              </div>
+              <input id="craftScaleSlider" type="range" min="0.7" max="1.5" step="0.05" value="1" class="eco-slider w-full" aria-label="각인 크기 조절 슬라이더">
+            </div>
+          </div>
+
+          <!-- 2. Eco Symbols -->
+          <div class="space-y-3 pt-4 border-t border-forestCharcoal/10">
+            <div class="flex items-center justify-between">
+              <span class="text-sm font-bold text-forestCharcoal">2. 심볼 스탬프 (최대 3개)</span>
+              <span id="craftSymbolCounter" class="text-xs font-semibold text-sageGreen tabular-nums">2 / 3 선택됨</span>
+            </div>
+            <div id="craftSymbolGrid" class="grid grid-cols-3 sm:grid-cols-5 gap-2"></div>
+            <p id="craftSymbolLimitMsg" class="hidden text-[11px] text-earthBrown font-medium">* 심볼은 최대 3개까지 선택할 수 있습니다. 기존 심볼을 한 번 더 눌러 해제한 뒤 선택해 주세요.</p>
+          </div>
+
+          <!-- 3. Generative Patina Accordion -->
+          <div class="pt-4 border-t border-forestCharcoal/10">
+            <button type="button" onclick="toggleCraftPatinaPanel()" class="w-full flex items-center justify-between text-left py-1 cursor-pointer group">
+              <div>
+                <span class="text-sm font-bold text-forestCharcoal group-hover:text-sageGreen transition-colors">3. 나만의 패턴 (Generative Patina · 선택 옵션)</span>
+                <span id="craftPatinaLabel" class="block text-[11px] text-forestCharcoal/60 mt-0.5">현재 선택: 적용 안 함</span>
+              </div>
+              <span id="craftPatinaArrow" class="text-sageGreen text-xs font-bold">▼</span>
+            </button>
+            <div id="craftPatinaOptions" class="hidden mt-3 grid grid-cols-2 gap-2">
+              <button type="button" onclick="setCraftPatina('none')" id="patina-none" class="p-3 rounded-xl border border-sageGreen bg-sageGreen/10 shadow-2xs text-left transition-all cursor-pointer">
+                <div class="text-xs font-bold text-forestCharcoal">적용 안 함</div>
+                <div class="text-[10px] text-forestCharcoal/65 mt-0.5">순수한 무광 질감 그대로 유지</div>
+              </button>
+              <button type="button" onclick="setCraftPatina('contour')" id="patina-contour" class="p-3 rounded-xl border border-forestCharcoal/12 bg-warmCream/40 hover:bg-warmCream text-left transition-all cursor-pointer">
+                <div class="text-xs font-bold text-forestCharcoal">등고선 (Contour)</div>
+                <div class="text-[10px] text-forestCharcoal/65 mt-0.5">자연의 지형을 닮은 잔잔한 나이테 선</div>
+              </button>
+              <button type="button" onclick="setCraftPatina('wave')" id="patina-wave" class="p-3 rounded-xl border border-forestCharcoal/12 bg-warmCream/40 hover:bg-warmCream text-left transition-all cursor-pointer">
+                <div class="text-xs font-bold text-forestCharcoal">느린 파동 (Wave)</div>
+                <div class="text-[10px] text-forestCharcoal/65 mt-0.5">SLOWAVE의 호흡이 담긴 유려한 물결선</div>
+              </button>
+              <button type="button" onclick="setCraftPatina('botanical')" id="patina-botanical" class="p-3 rounded-xl border border-forestCharcoal/12 bg-warmCream/40 hover:bg-warmCream text-left transition-all cursor-pointer">
+                <div class="text-xs font-bold text-forestCharcoal">스톤 결 (Grain)</div>
+                <div class="text-[10px] text-forestCharcoal/65 mt-0.5">흙과 돌의 미세한 숨결을 표현한 텍스처</div>
+              </button>
+            </div>
+          </div>
+
+          <!-- 4. Save & Sync CTA -->
+          <div class="pt-4 border-t border-forestCharcoal/10 space-y-2.5">
+            <button type="button" onclick="saveCraftToOrder()" class="w-full py-4 bg-sageGreen hover:bg-sageDark text-white text-sm sm:text-base font-bold rounded-2xl shadow-md hover:shadow-lg transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+              <span>나만의 각인 저장 및 주문에 반영하기</span>
+            </button>
+            <p id="craftSavedToast" class="hidden text-center text-xs font-semibold text-sageDark">✓ 커스텀 각인 디자인이 저장되어 아래 주문 섹션에 반영되었습니다.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 4: SUSTAINABILITY & AI CARE GUIDE ================= -->
+  <section id="sustainability" class="py-24 bg-white/50 border-y border-forestCharcoal/10">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="max-w-3xl mx-auto text-center space-y-4 break-keep mb-16">
+        <div class="w-10 h-px bg-sageGreen/25 mx-auto"></div>
+        <span class="block text-xs font-bold text-sageGreen tracking-widest uppercase">Ethics & Care</span>
+        <h2 class="text-3xl md:text-4xl font-sans font-bold tracking-tight text-forestCharcoal">
+          ‘그린워싱’을 배제한 정직한 실천
+        </h2>
+        <p class="text-base text-forestCharcoal/80 leading-relaxed font-light">
+          새 텀블러를 매 시즌 사들이는 것은 친환경이 아닙니다.<br class="hidden sm:inline">
+          진짜 환경 보호는 <strong>하나의 텀블러를 올바르게 관리하며 10년 이상 소중히 쓰는 것</strong>에서 시작됩니다.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <!-- Left: Eco Habit Tracker -->
+        <div class="lg:col-span-5 bg-warmCream p-8 rounded-3xl border border-forestCharcoal/10 shadow-sm space-y-6 break-keep">
+          <div class="space-y-2">
+            <h3 class="text-xl font-bold font-sans tracking-tight text-forestCharcoal">정직한 습관 트래커</h3>
+            <p class="text-xs text-forestCharcoal/70">
+              과장된 수치 대신, 일주일 사용 일수에 따라 1년간 절약되는 일회용 플라스틱 컵의 실제 개수를 투명하게 확인하세요.
+            </p>
+          </div>
+
+          <!-- Slider UI -->
+          <div class="space-y-3 pt-2">
+            <div class="flex justify-between items-center text-sm font-semibold text-forestCharcoal">
+              <span>일주일 텀블러 사용 일수</span>
+              <span class="text-base text-sageDark"><strong id="sliderDaysVal" class="text-xl text-sageGreen font-serif">5</strong>일 / 주</span>
+            </div>
+            <input type="range" id="habitSlider" min="1" max="7" value="5" class="eco-slider w-full">
+            <div class="flex justify-between text-[11px] text-forestCharcoal/50">
+              <span>주 1일</span>
+              <span>주 3일</span>
+              <span>주 5일</span>
+              <span>주 7일 (매일)</span>
+            </div>
+          </div>
+
+          <!-- Calculated Results Box -->
+          <div class="p-6 bg-white/80 rounded-2xl border border-sageGreen/20 space-y-4">
+            <div class="text-xs text-forestCharcoal/70">연간 절약되는 일회용 컵 수량 (52주 기준)</div>
+            <div class="flex items-baseline gap-2">
+              <span id="savedCupsCount" class="text-4xl font-serif font-bold text-sageGreen tabular-nums">260</span>
+              <span class="text-base font-medium text-forestCharcoal">개의 일회용 컵</span>
+            </div>
+            <div class="text-xs text-forestCharcoal/80 pt-3 border-t border-forestCharcoal/10 space-y-1">
+              <p>🌱 <strong>높이 환산:</strong> 컵을 쌓았을 때 약 <span id="cupHeightMeters" class="font-semibold text-sageDark">26</span>m (아파트 9층 높이의 쓰레기 더미 방지)</p>
+              <p>💧 <strong>정직한 약속:</strong> 무조건적인 텀블러 구매보다 일주일에 3일 이상 꾸준히 쓰는 습관이 지구에 훨씬 더 이롭습니다.</p>
+            </div>
+          </div>
+
+          <!-- AI Ecosystem Butterfly Effect Canvas -->
+          <div class="p-4 bg-white/80 rounded-2xl border border-sageGreen/20 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-1.5">
+                <span id="ecoStageDot" class="w-2 h-2 rounded-full bg-sageGreen animate-pulse"></span>
+                <span id="ecoStageLabel" class="text-[11px] font-bold text-forestCharcoal">완전한 순환 생태계</span>
+              </div>
+            </div>
+
+            <div class="relative rounded-xl overflow-hidden border border-sageGreen/20 bg-[#EFE9DB]">
+              <canvas id="ecoResonanceCanvas" class="block w-full h-[236px] cursor-crosshair"></canvas>
+              <div class="absolute bottom-2 left-3 right-3 flex items-center justify-between text-[10px] pointer-events-none">
+                <span class="px-2 py-0.5 rounded-full bg-white/75 backdrop-blur-xs text-forestCharcoal/80 font-medium">AI 생태계 공명 캔버스</span>
+                <span id="ecoCanvasHint" class="px-2 py-0.5 rounded-full bg-white/75 backdrop-blur-xs text-sageDark font-medium">커서를 올려 반딧불이 모으기</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: AI Care Advisor -->
+        <div class="lg:col-span-7 bg-warmCream p-8 rounded-3xl border border-forestCharcoal/10 shadow-sm space-y-6 break-keep">
+          <div class="space-y-2">
+            <div class="inline-flex items-center gap-2 text-xs font-bold text-sageGreen tracking-wider uppercase">
+              <span>SLOWAVE Care Advisor</span>
+            </div>
+            <h3 class="text-xl font-bold font-sans tracking-tight text-forestCharcoal">10년을 쓰는 올바른 케어 가이드</h3>
+            <p class="text-xs text-forestCharcoal/70">
+              텀블러를 버리지 않고 오래 쓰는 비결은 올바른 세척과 패킹 관리입니다. 고민되는 관리법을 확인하세요.
+            </p>
+          </div>
+
+          <!-- Accordion List -->
+          <div class="space-y-3" id="careAccordion">
+            <div class="border border-forestCharcoal/10 rounded-xl overflow-hidden bg-white/70">
+              <button onclick="toggleAccordion('care-1')" class="w-full px-5 py-4 text-left flex items-center justify-between text-sm font-bold text-forestCharcoal hover:bg-white/90">
+                <span class="flex items-center gap-2">
+                  <span class="text-sageGreen font-serif">01.</span>
+                  <span>첫 사용 시 연마제 제거법 (First Cleanse)</span>
+                </span>
+                <span id="arrow-care-1" class="text-sageGreen transition-transform">▼</span>
+              </button>
+              <div id="care-1" class="px-5 pb-4 text-xs text-forestCharcoal/80 leading-relaxed space-y-2">
+                <p>1. 키친타월에 식용유를 소량 묻혀 스테인리스 내부와 림을 꼼꼼히 닦아냅니다 (연마제 흡착).</p>
+                <p>2. 베이킹소다를 뿌려 남은 기름기를 닦아낸 후 주방세제로 깨끗이 세척합니다.</p>
+                <p>3. 마지막으로 식초를 탄 미온수에 10분간 담근 뒤 헹궈주면 안심하고 사용하실 수 있습니다.</p>
+              </div>
+            </div>
+
+            <div class="border border-forestCharcoal/10 rounded-xl overflow-hidden bg-white/70">
+              <button onclick="toggleAccordion('care-2')" class="w-full px-5 py-4 text-left flex items-center justify-between text-sm font-bold text-forestCharcoal hover:bg-white/90">
+                <span class="flex items-center gap-2">
+                  <span class="text-sageGreen font-serif">02.</span>
+                  <span>커피·차 착색 및 찌든 냄새 제거 (Deodorize)</span>
+                </span>
+                <span id="arrow-care-2" class="text-sageGreen transition-transform">▶</span>
+              </button>
+              <div id="care-2" class="hidden px-5 pb-4 text-xs text-forestCharcoal/80 leading-relaxed space-y-2">
+                <p>1. 텀블러 내부에 따뜻한 물을 가득 채우고 <strong>베이킹소다 1큰술</strong>을 풀어줍니다.</p>
+                <p>2. 뚜껑을 닫지 않은 채로 30분~1시간 방치한 뒤 부드러운 수세미로 가볍게 헹굽니다.</p>
+                <p>3. 냄새가 깊게 배었을 때는 미온수에 <strong>식초 1~2방울</strong>이나 <strong>쌀뜨물</strong>을 채워 하룻밤 두면 말끔해집니다.</p>
+              </div>
+            </div>
+
+            <div class="border border-forestCharcoal/10 rounded-xl overflow-hidden bg-white/70">
+              <button onclick="toggleAccordion('care-3')" class="w-full px-5 py-4 text-left flex items-center justify-between text-sm font-bold text-forestCharcoal hover:bg-white/90">
+                <span class="flex items-center gap-2">
+                  <span class="text-sageGreen font-serif">03.</span>
+                  <span>실리콘 패킹 분리 세척 & 곰팡이 방지 (Gasket Care)</span>
+                </span>
+                <span id="arrow-care-3" class="text-sageGreen transition-transform">▶</span>
+              </button>
+              <div id="care-3" class="hidden px-5 pb-4 text-xs text-forestCharcoal/80 leading-relaxed space-y-2">
+                <p>1. 뚜껑 틈새의 실리콘 패킹은 끝이 둥근 이쑤시개나 티스푼으로 상처 나지 않게 조심스럽게 분리합니다.</p>
+                <p>2. 베이킹소다를 푼 미온수에 15분간 담가 기름기와 물때를 불린 후 부드럽게 세척합니다.</p>
+                <p>3. <strong>가장 중요한 점:</strong> 반드시 통풍이 잘되는 그늘에서 완전히 건조한 뒤 조립해야 곰팡이를 원천 방지합니다.</p>
+              </div>
+            </div>
+
+            <div class="border border-forestCharcoal/10 rounded-xl overflow-hidden bg-white/70">
+              <button onclick="toggleAccordion('care-4')" class="w-full px-5 py-4 text-left flex items-center justify-between text-sm font-bold text-forestCharcoal hover:bg-white/90">
+                <span class="flex items-center gap-2">
+                  <span class="text-sageGreen font-serif">04.</span>
+                  <span>내부 하얀 미네랄 물때(스케일) 제거 (Descaling)</span>
+                </span>
+                <span id="arrow-care-4" class="text-sageGreen transition-transform">▶</span>
+              </button>
+              <div id="care-4" class="hidden px-5 pb-4 text-xs text-forestCharcoal/80 leading-relaxed space-y-2">
+                <p>1. 물속 칼슘·마그네슘 성분으로 인해 생기는 하얀 얼룩은 부식이 아닌 자연스러운 미네랄 침착입니다.</p>
+                <p>2. 미온수에 <strong>구연산 1티스푼</strong>을 녹여 텀블러에 붓고 약 1~2시간 불려둡니다.</p>
+                <p>3. 부드러운 병 솔로 가볍게 닦아낸 후 깨끗한 물로 헹궈내면 본래의 깨끗한 광택이 돌아옵니다.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 4.5: SLOWAVE REFURBISH STUDIO ================= -->
+  <section id="refurbish" class="py-24 bg-white/55 border-b border-forestCharcoal/10">
+    <div class="max-w-6xl mx-auto px-6">
+      <!-- Section Header -->
+      <div class="max-w-3xl mx-auto text-center space-y-4 break-keep mb-14">
+        <div class="w-10 h-px bg-sageGreen/25 mx-auto"></div>
+        <div class="inline-flex items-center gap-2 text-xs font-bold text-sageGreen tracking-widest uppercase">
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+          <span>SLOWAVE Refurbish Studio · Circular Design</span>
+        </div>
+        <h2 class="text-3xl md:text-4xl font-sans font-bold tracking-tight text-forestCharcoal leading-snug">
+          버리기 전에, 다시 숨을 불어넣다 — SLOWAVE 리퍼브 공방
+        </h2>
+        <p class="text-sm sm:text-base text-forestCharcoal/80 leading-relaxed font-light">
+          새 텀블러를 구매하기 전, 서랍 속에 잠든 낡은 텀블러를 먼저 살펴보세요.<br class="hidden sm:inline">
+          작은 부품 교체와 표면 복원만으로도 우리의 일상은 충분히 이어질 수 있습니다.
+        </p>
+      </div>
+
+      <!-- 2-Column Responsive Interactive Layout -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Left: Self Diagnosis & Repair Options Checklist -->
+        <div class="lg:col-span-7 space-y-4 break-keep">
+          <div class="flex items-center justify-between px-1">
+            <h3 class="text-base sm:text-lg font-serif font-bold text-forestCharcoal flex items-center gap-2">
+              <svg class="w-4 h-4 text-sageGreen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              <span>나의 텀블러 상태 자가 진단 & 수선 옵션 선택</span>
+            </h3>
+            <span class="text-xs text-forestCharcoal/60">복수 선택 가능</span>
+          </div>
+
+          <div class="space-y-3">
+            <!-- Option 1 -->
+            <label id="refurb-card-packing" class="group flex items-center justify-between gap-4 p-5 rounded-2xl border border-forestCharcoal/12 bg-white/85 hover:bg-white hover:border-sageGreen/45 cursor-pointer transition-all duration-200">
+              <div class="flex items-start gap-3.5">
+                <input type="checkbox" id="refurb-chk-packing" onchange="toggleRefurbishOption('packing')" class="sr-only">
+                <span id="refurb-box-packing" class="mt-0.5 w-5 h-5 rounded-md border border-forestCharcoal/30 bg-white group-hover:border-sageGreen flex items-center justify-center flex-shrink-0 transition-colors"></span>
+                <div class="space-y-1">
+                  <div class="text-sm sm:text-base font-semibold text-forestCharcoal">실리콘 패킹 노화 및 누수</div>
+                  <div class="text-xs text-forestCharcoal/65">패킹 1:1 정밀 교체</div>
+                </div>
+              </div>
+              <div class="text-right flex-shrink-0">
+                <span class="text-sm sm:text-base font-serif font-bold text-sageGreen tabular-nums">3,000원</span>
+              </div>
+            </label>
+
+            <!-- Option 2 -->
+            <label id="refurb-card-coating" class="group flex items-center justify-between gap-4 p-5 rounded-2xl border border-forestCharcoal/12 bg-white/85 hover:bg-white hover:border-sageGreen/45 cursor-pointer transition-all duration-200">
+              <div class="flex items-start gap-3.5">
+                <input type="checkbox" id="refurb-chk-coating" onchange="toggleRefurbishOption('coating')" class="sr-only">
+                <span id="refurb-box-coating" class="mt-0.5 w-5 h-5 rounded-md border border-forestCharcoal/30 bg-white group-hover:border-sageGreen flex items-center justify-center flex-shrink-0 transition-colors"></span>
+                <div class="space-y-1">
+                  <div class="text-sm sm:text-base font-semibold text-forestCharcoal">외관 스크래치 및 코팅 벗겨짐</div>
+                  <div class="text-xs text-forestCharcoal/65">샌딩 연마 및 자연 톤 재도장</div>
+                </div>
+              </div>
+              <div class="text-right flex-shrink-0">
+                <span class="text-sm sm:text-base font-serif font-bold text-sageGreen tabular-nums">8,000원</span>
+              </div>
+            </label>
+
+            <!-- Option 3 -->
+            <label id="refurb-card-lid" class="group flex items-center justify-between gap-4 p-5 rounded-2xl border border-forestCharcoal/12 bg-white/85 hover:bg-white hover:border-sageGreen/45 cursor-pointer transition-all duration-200">
+              <div class="flex items-start gap-3.5">
+                <input type="checkbox" id="refurb-chk-lid" onchange="toggleRefurbishOption('lid')" class="sr-only">
+                <span id="refurb-box-lid" class="mt-0.5 w-5 h-5 rounded-md border border-forestCharcoal/30 bg-white group-hover:border-sageGreen flex items-center justify-center flex-shrink-0 transition-colors"></span>
+                <div class="space-y-1">
+                  <div class="text-sm sm:text-base font-semibold text-forestCharcoal">입구/뚜껑 파손 및 분실</div>
+                  <div class="text-xs text-forestCharcoal/65">호환 리드 부품 리퍼브</div>
+                </div>
+              </div>
+              <div class="text-right flex-shrink-0">
+                <span class="text-sm sm:text-base font-serif font-bold text-sageGreen tabular-nums">5,000원</span>
+              </div>
+            </label>
+
+            <!-- Option 4 -->
+            <label id="refurb-card-steam" class="group flex items-center justify-between gap-4 p-5 rounded-2xl border border-forestCharcoal/12 bg-white/85 hover:bg-white hover:border-sageGreen/45 cursor-pointer transition-all duration-200">
+              <div class="flex items-start gap-3.5">
+                <input type="checkbox" id="refurb-chk-steam" onchange="toggleRefurbishOption('steam')" class="sr-only">
+                <span id="refurb-box-steam" class="mt-0.5 w-5 h-5 rounded-md border border-forestCharcoal/30 bg-white group-hover:border-sageGreen flex items-center justify-center flex-shrink-0 transition-colors"></span>
+                <div class="space-y-1">
+                  <div class="text-sm sm:text-base font-semibold text-forestCharcoal">내부 물때 및 착색 심화</div>
+                  <div class="text-xs text-forestCharcoal/65">고온 스팀 & 구연산 전해 세척</div>
+                </div>
+              </div>
+              <div class="text-right flex-shrink-0">
+                <span class="text-sm sm:text-base font-serif font-bold text-sageGreen tabular-nums">4,000원</span>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Right: Real-time Estimate & Lifespan Extension Report Card -->
+        <div class="lg:col-span-5 bg-warmCream p-7 sm:p-8 rounded-3xl border border-forestCharcoal/15 shadow-lg space-y-6 break-keep">
+          <div class="space-y-1 pb-4 border-b border-forestCharcoal/10">
+            <span class="text-[11px] font-bold text-sageGreen uppercase tracking-wider">Refurbish Estimate Report</span>
+            <h3 class="text-xl font-sans font-bold tracking-tight text-forestCharcoal">실시간 리퍼브 견적 & 수명 연장 리포트</h3>
+          </div>
+
+          <!-- Selected Items Breakdown -->
+          <div class="space-y-2.5">
+            <div class="text-xs font-semibold text-forestCharcoal/70">선택된 수선 항목</div>
+            <div id="refurbSelectedList">
+              <div class="p-4 bg-white/60 rounded-2xl border border-dashed border-forestCharcoal/20 text-center space-y-1">
+                <p class="text-sm font-medium text-forestCharcoal/65">수선 항목을 선택해 주세요</p>
+                <p class="text-[11px] text-forestCharcoal/50">좌측 진단 카드에서 필요한 케어를 체크하면 예상 비용이 자동 합산됩니다.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Total Repair Cost -->
+          <div class="flex items-baseline justify-between pt-2 border-t border-forestCharcoal/10">
+            <span class="text-sm font-semibold text-forestCharcoal/80">예상 수선 비용</span>
+            <span id="refurbTotalCost" class="text-sm font-medium text-forestCharcoal/50">수선 항목을 선택해 주세요</span>
+          </div>
+
+          <!-- Ethical Circular Impact Message -->
+          <div class="p-4 bg-sageGreen/10 rounded-2xl border border-sageGreen/25 space-y-1.5">
+            <div class="flex items-center gap-1.5 text-xs font-bold text-sageDark">
+              <svg class="w-4 h-4 text-sageGreen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+              <span>순환형 디자인(Circular Design) 기대 효과</span>
+            </div>
+            <p class="text-xs text-forestCharcoal/85 leading-relaxed">
+              새 텀블러 생산 대비 <strong class="font-semibold text-sageDark">약 85%의 자원을 아끼고</strong>, 텀블러의 수명을 <strong class="font-semibold text-sageDark">평균 +3년 연장</strong>할 수 있습니다.
+            </p>
+          </div>
+
+          <!-- Refurbish Application CTA Button -->
+          <button id="refurbSubmitBtn" onclick="openRefurbishModal()" disabled class="w-full py-4 bg-sageGreen hover:bg-sageDark disabled:bg-forestCharcoal/20 disabled:text-forestCharcoal/45 disabled:cursor-not-allowed text-white text-sm sm:text-base font-bold rounded-2xl shadow-md hover:shadow-lg disabled:shadow-none transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            <span>수선 및 리퍼브 신청하기</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 4.8: REVIEWS & ARCHIVE CAROUSEL ================= -->
+  <section id="reviews" class="py-24 bg-[#EFE9DC]/65 border-b border-forestCharcoal/10 overflow-hidden">
+    <div class="max-w-6xl mx-auto px-6">
+      <!-- Header with Right-Top Circular Controls -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 break-keep">
+        <div class="space-y-3 max-w-2xl">
+          <div class="flex items-center gap-2.5">
+            <span class="w-7 h-px bg-sageGreen/25 shrink-0"></span>
+            <span class="text-xs font-bold text-sageGreen tracking-widest uppercase">Reviews & Archive · Slow Habit Stories</span>
+          </div>
+          <h2 class="text-3xl md:text-4xl font-sans font-bold tracking-tight text-forestCharcoal">
+            함께 이어가는 일상의 기록
+          </h2>
+          <p class="text-sm sm:text-base text-forestCharcoal/80 leading-relaxed font-light">
+            새 텀블러와 함께 시작한 작은 습관부터, 리퍼브 공방을 통해 다시 숨을 불어넣은<br>
+            오래된 텀블러의 이야기까지.
+          </p>
+        </div>
+
+        <!-- Carousel Controls -->
+        <div class="flex items-center gap-2.5 self-start md:self-end shrink-0">
+          <span class="text-[11px] text-forestCharcoal/50 mr-1.5 hidden sm:inline">좌우 드래그 또는 화살표로 넘겨보세요</span>
+          <button type="button" onclick="scrollReviewsCarousel('prev')" aria-label="이전 기록 보기" class="w-10 h-10 rounded-full border border-forestCharcoal/20 bg-white/85 hover:bg-sageGreen hover:border-sageGreen hover:text-white text-forestCharcoal flex items-center justify-center shadow-2xs transition-all duration-200 cursor-pointer">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <button type="button" onclick="scrollReviewsCarousel('next')" aria-label="다음 기록 보기" class="w-10 h-10 rounded-full border border-forestCharcoal/20 bg-white/85 hover:bg-sageGreen hover:border-sageGreen hover:text-white text-forestCharcoal flex items-center justify-center shadow-2xs transition-all duration-200 cursor-pointer">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Horizontal Scroll & Drag-to-Scroll Container -->
+      <div id="reviewsCarousel" class="flex gap-6 overflow-x-auto scroll-smooth snap-x snap-mandatory scrollbar-hide pb-4 cursor-grab select-none">
+        <!-- Review 1 -->
+        <article class="min-w-[300px] sm:min-w-[360px] max-w-[360px] snap-start flex-shrink-0 bg-warmCream p-7 rounded-3xl border border-forestCharcoal/12 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between gap-6 break-keep">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-semibold bg-white/90 text-forestCharcoal/85 border border-forestCharcoal/12">
+                <span class="w-2.5 h-2.5 rounded-full border border-black/10 bg-[#5E6D58]"></span>
+                <span>세이지 그린 · 사용 312일째</span>
+              </span>
+              <svg class="w-4 h-4 text-sageGreen/40 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+            </div>
+            <p class="text-sm text-forestCharcoal/85 leading-relaxed font-normal">
+              “출근길 일회용 컵 대신 세이지 그린과 함께한 지 열 달이 넘었습니다. 차분한 무광 질감과 결로 없는 이중벽 덕분에 사무실 책상 위 서류가 젖을 일이 전혀 없어요.”
+            </p>
+          </div>
+          <div class="pt-4 border-t border-forestCharcoal/10 flex items-center justify-between text-xs text-forestCharcoal/60">
+            <span class="font-semibold text-forestCharcoal/85">김*연님</span>
+            <span class="tabular-nums">2026.10</span>
+          </div>
+        </article>
+
+        <!-- Review 2 -->
+        <article class="min-w-[300px] sm:min-w-[360px] max-w-[360px] snap-start flex-shrink-0 bg-warmCream p-7 rounded-3xl border border-forestCharcoal/12 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between gap-6 break-keep">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-semibold bg-sageGreen/15 text-sageDark border border-sageGreen/25">
+                <svg class="w-3 h-3 text-sageGreen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+                <span>리퍼브 공방 · 패킹/재도장 복원</span>
+              </span>
+              <svg class="w-4 h-4 text-sageGreen/40 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+            </div>
+            <p class="text-sm text-forestCharcoal/85 leading-relaxed font-normal">
+              “2년 넘게 쓰던 텀블러라 버릴까 고민했는데, 리퍼브 공방에서 샌딩 재도장과 패킹 교체를 받으니 새것처럼 단정해졌습니다. 버리지 않고 고쳐 쓰는 만족감이 크네요.”
+            </p>
+          </div>
+          <div class="pt-4 border-t border-forestCharcoal/10 flex items-center justify-between text-xs text-forestCharcoal/60">
+            <span class="font-semibold text-forestCharcoal/85">이*호님</span>
+            <span class="tabular-nums">2026.10</span>
+          </div>
+        </article>
+
+        <!-- Review 3 -->
+        <article class="min-w-[300px] sm:min-w-[360px] max-w-[360px] snap-start flex-shrink-0 bg-warmCream p-7 rounded-3xl border border-forestCharcoal/12 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between gap-6 break-keep">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-semibold bg-white/90 text-forestCharcoal/85 border border-forestCharcoal/12">
+                <span class="w-2.5 h-2.5 rounded-full border border-black/10 bg-[#D7C5A7]"></span>
+                <span>오트 크림 · 사용 185일째</span>
+              </span>
+              <svg class="w-4 h-4 text-sageGreen/40 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+            </div>
+            <p class="text-sm text-forestCharcoal/85 leading-relaxed font-normal">
+              “오트 크림 색상이 책상 위 어디에 두어도 차분하게 어우러져 매일 아침 커피를 담는 루틴이 즐거워졌어요. 500mL 용량이 적당하고 가벼워 매일 들고 다닙니다.”
+            </p>
+          </div>
+          <div class="pt-4 border-t border-forestCharcoal/10 flex items-center justify-between text-xs text-forestCharcoal/60">
+            <span class="font-semibold text-forestCharcoal/85">박*진님</span>
+            <span class="tabular-nums">2026.09</span>
+          </div>
+        </article>
+
+        <!-- Review 4 -->
+        <article class="min-w-[300px] sm:min-w-[360px] max-w-[360px] snap-start flex-shrink-0 bg-warmCream p-7 rounded-3xl border border-forestCharcoal/12 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between gap-6 break-keep">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-semibold bg-white/90 text-forestCharcoal/85 border border-forestCharcoal/12">
+                <span class="w-2.5 h-2.5 rounded-full border border-black/10 bg-[#7A624E]"></span>
+                <span>어스 브라운 · 사용 420일째</span>
+              </span>
+              <svg class="w-4 h-4 text-sageGreen/40 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+            </div>
+            <p class="text-sm text-forestCharcoal/85 leading-relaxed font-normal">
+              “1년 넘게 매일 휴대하며 가방에 넣고 다니는데도 보온·보냉력이 처음과 다름없습니다. 묵직한 어스 브라운 컬러가 오래 볼수록 질리지 않고 편안합니다.”
+            </p>
+          </div>
+          <div class="pt-4 border-t border-forestCharcoal/10 flex items-center justify-between text-xs text-forestCharcoal/60">
+            <span class="font-semibold text-forestCharcoal/85">정*우님</span>
+            <span class="tabular-nums">2026.09</span>
+          </div>
+        </article>
+
+        <!-- Review 5 -->
+        <article class="min-w-[300px] sm:min-w-[360px] max-w-[360px] snap-start flex-shrink-0 bg-warmCream p-7 rounded-3xl border border-forestCharcoal/12 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between gap-6 break-keep">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-semibold bg-sageGreen/15 text-sageDark border border-sageGreen/25">
+                <svg class="w-3 h-3 text-sageGreen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+                <span>리퍼브 공방 · 전해 세척/리드 교체</span>
+              </span>
+              <svg class="w-4 h-4 text-sageGreen/40 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+            </div>
+            <p class="text-sm text-forestCharcoal/85 leading-relaxed font-normal">
+              “카페 라떼를 자주 담아 내부 착색과 뚜껑 헐거움이 신경 쓰였는데, 고온 스팀 세척과 리드 부품 교체를 받고 완전히 새 숨이 불어넣어진 기분입니다.”
+            </p>
+          </div>
+          <div class="pt-4 border-t border-forestCharcoal/10 flex items-center justify-between text-xs text-forestCharcoal/60">
+            <span class="font-semibold text-forestCharcoal/85">최*아님</span>
+            <span class="tabular-nums">2026.08</span>
+          </div>
+        </article>
+
+        <!-- Review 6 -->
+        <article class="min-w-[300px] sm:min-w-[360px] max-w-[360px] snap-start flex-shrink-0 bg-warmCream p-7 rounded-3xl border border-forestCharcoal/12 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between gap-6 break-keep">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-semibold bg-white/90 text-forestCharcoal/85 border border-forestCharcoal/12">
+                <span class="w-2.5 h-2.5 rounded-full border border-black/10 bg-[#5E6D58]"></span>
+                <span>세이지 그린 · 사용 94일째</span>
+              </span>
+              <svg class="w-4 h-4 text-sageGreen/40 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+            </div>
+            <p class="text-sm text-forestCharcoal/85 leading-relaxed font-normal">
+              “운전 중에도 한 손으로 원터치 플립 캡을 열기 편해 장거리 이동 시 큰 도움이 됩니다. 입술에 닿는 스테인리스 림 마감도 매끄러워 위생적으로 쓰고 있어요.”
+            </p>
+          </div>
+          <div class="pt-4 border-t border-forestCharcoal/10 flex items-center justify-between text-xs text-forestCharcoal/60">
+            <span class="font-semibold text-forestCharcoal/85">한*민님</span>
+            <span class="tabular-nums">2026.08</span>
+          </div>
+        </article>
+
+        <!-- Review 7 -->
+        <article class="min-w-[300px] sm:min-w-[360px] max-w-[360px] snap-start flex-shrink-0 bg-warmCream p-7 rounded-3xl border border-forestCharcoal/12 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between gap-6 break-keep">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-semibold bg-white/90 text-forestCharcoal/85 border border-forestCharcoal/12">
+                <span class="w-2.5 h-2.5 rounded-full border border-black/10 bg-[#D7C5A7]"></span>
+                <span>오트 크림 · 사용 267일째</span>
+              </span>
+              <svg class="w-4 h-4 text-sageGreen/40 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+            </div>
+            <p class="text-sm text-forestCharcoal/85 leading-relaxed font-normal">
+              “케어 가이드대로 베이킹소다와 구연산 세척만 지켜주니 냄새 배임 없이 깔끔합니다. 일회용 컵을 사지 않는 습관이 어느새 당연한 일상이 되었어요.”
+            </p>
+          </div>
+          <div class="pt-4 border-t border-forestCharcoal/10 flex items-center justify-between text-xs text-forestCharcoal/60">
+            <span class="font-semibold text-forestCharcoal/85">윤*서님</span>
+            <span class="tabular-nums">2026.07</span>
+          </div>
+        </article>
+
+        <!-- Review 8 -->
+        <article class="min-w-[300px] sm:min-w-[360px] max-w-[360px] snap-start flex-shrink-0 bg-warmCream p-7 rounded-3xl border border-forestCharcoal/12 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between gap-6 break-keep">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-semibold bg-sageGreen/15 text-sageDark border border-sageGreen/25">
+                <svg class="w-3 h-3 text-sageGreen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+                <span>리퍼브 공방 · 패킹 1:1 정밀 교체</span>
+              </span>
+              <svg class="w-4 h-4 text-sageGreen/40 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+            </div>
+            <p class="text-sm text-forestCharcoal/85 leading-relaxed font-normal">
+              “패킹만 낡았는데 텀블러 전체를 새로 사기 아까웠거든요. 작은 부품만 정밀 교체하고 나니 누수가 싹 사라져서 앞으로 3년은 더 함께할 생각입니다.”
+            </p>
+          </div>
+          <div class="pt-4 border-t border-forestCharcoal/10 flex items-center justify-between text-xs text-forestCharcoal/60">
+            <span class="font-semibold text-forestCharcoal/85">강*현님</span>
+            <span class="tabular-nums">2026.07</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 4.9: LOCATION & DIRECTIONS ================= -->
+  <section id="location" class="py-24 bg-warmCream border-b border-forestCharcoal/10 break-keep">
+    <div class="max-w-5xl mx-auto px-6 space-y-10">
+      <div class="text-center space-y-3">
+        <div class="w-10 h-px bg-sageGreen/25 mx-auto mb-1"></div>
+        <span class="block text-xs font-bold text-sageGreen tracking-widest uppercase">Location & Directions</span>
+        <h2 class="text-3xl md:text-4xl font-sans font-bold tracking-tight text-forestCharcoal">
+          찾아오시는 길 안내
+        </h2>
+        <p class="text-sm text-forestCharcoal/80 max-w-xl mx-auto leading-relaxed font-light">
+          텀블러 실물 확인부터 오래된 텀블러의 수선 접수까지,<br>
+          차분한 오프라인 공간에서 만나보세요.
+        </p>
+      </div>
+
+      <!-- Responsive Google Maps Embed Container -->
+      <div class="w-full max-w-full h-[360px] rounded-2xl overflow-hidden border border-forestCharcoal/12 shadow-sm bg-[#EFE9DC]">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m5!3m3!1m2!1s0x357b416a0830a03d%3A0x1863da940bb7e82a!2z7ZWc7Iug64yA7ZWZ6rWQIOyEseu5iO2VmeyCrA!5e0!3m2!1sko!2skr!4v1795500072947!5m2!1sko!2skr"
+          width="600"
+          height="450"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"
+          title="SLOWAVE 찾아오시는 길 지도"
+          class="w-full h-full block"
+        ></iframe>
+      </div>
+
+      <!-- Clean Plain-Text Info Rows (No Card Boxes) -->
+      <div class="pt-4 border-t border-sageGreen/15 space-y-1.5 text-xs sm:text-sm leading-snug text-forestCharcoal break-keep">
+        <div class="grid grid-cols-[64px_1fr] sm:grid-cols-[72px_1fr] items-baseline gap-x-1.5">
+          <span class="font-semibold text-sageDark whitespace-nowrap">주소 :</span>
+          <span class="text-forestCharcoal/90">경기도 오산시 한신대길 137 성빈학사</span>
+        </div>
+
+        <div class="grid grid-cols-[64px_1fr] sm:grid-cols-[72px_1fr] items-baseline gap-x-1.5">
+          <span class="font-semibold text-sageDark whitespace-nowrap">대중교통 :</span>
+          <span class="text-forestCharcoal/90">병점역에서 1550-1번 또는 1550-2번 버스 이용</span>
+        </div>
+
+        <div class="grid grid-cols-[64px_1fr] sm:grid-cols-[72px_1fr] items-baseline gap-x-1.5">
+          <span class="font-semibold text-sageDark whitespace-nowrap">운영시간 :</span>
+          <span class="text-forestCharcoal/90">평일 10:00 – 18:00 (주말 및 공휴일 휴무)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 5: ORDER & PURCHASE SIMULATION ================= -->
+  <section id="shop" class="py-24">
+    <div class="max-w-4xl mx-auto px-6">
+      <div class="text-center space-y-3 mb-12 break-keep">
+        <div class="w-10 h-px bg-sageGreen/25 mx-auto mb-1"></div>
+        <span class="block text-xs font-bold text-sageGreen tracking-widest uppercase">Order & Commitment</span>
+        <h2 class="text-3xl md:text-4xl font-sans font-bold tracking-tight text-forestCharcoal">
+          오래가는 좋은 습관의 시작
+        </h2>
+        <p class="text-sm text-forestCharcoal/80">
+          하나를 소중히 관리하며 평생 쓰는 정직한 실천, SLOWAVE 데일리 텀블러와 함께하세요.
+        </p>
+      </div>
+
+      <!-- Order Form Card -->
+      <div class="bg-white p-8 sm:p-10 rounded-3xl border border-forestCharcoal/10 shadow-lg space-y-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center pb-8 border-b border-forestCharcoal/10">
+          <!-- Mini Tumbler Preview -->
+          <div class="flex items-center gap-6">
+            <div class="w-24 h-32 bg-warmCream rounded-2xl overflow-hidden flex items-center justify-center border border-forestCharcoal/10 shadow-2xs">
+              <img id="orderTumblerThumbImg" src="/assets/images/tumbler_sage_green.png" alt="SLOWAVE 데일리 텀블러" class="w-full h-full object-cover">
+            </div>
+            <div>
+              <span class="text-xs text-sageGreen font-semibold uppercase tracking-wider">SLOWAVE Daily</span>
+              <h3 class="text-xl font-bold font-serif text-forestCharcoal">데일리 텀블러 500mL</h3>
+              <p class="text-xs text-forestCharcoal/60 mt-1">STS 304 / 원터치 플립 락 / 음각 그립</p>
+              <div class="text-lg font-bold text-forestCharcoal mt-2 font-serif">29,000원</div>
+            </div>
+          </div>
+
+          <!-- Color Option Selector -->
+          <div class="space-y-3">
+            <label class="block text-xs font-semibold text-forestCharcoal">컬러 선택</label>
+            <div class="grid grid-cols-3 gap-2">
+              <button onclick="changeColor('sage')" id="order-chip-sage" class="p-2.5 rounded-xl border-2 border-sageGreen bg-sageGreen/10 flex flex-col items-center gap-1.5 transition-all">
+                <span class="w-5 h-5 rounded-full bg-[#5E6D58] border border-white"></span>
+                <span class="text-xs font-semibold text-forestCharcoal">세이지 그린</span>
+              </button>
+              <button onclick="changeColor('oat')" id="order-chip-oat" class="p-2.5 rounded-xl border border-forestCharcoal/15 hover:bg-forestCharcoal/5 flex flex-col items-center gap-1.5 transition-all">
+                <span class="w-5 h-5 rounded-full bg-[#E3DDD0] border border-forestCharcoal/20"></span>
+                <span class="text-xs font-medium text-forestCharcoal">오트 크림</span>
+              </button>
+              <button onclick="changeColor('earth')" id="order-chip-earth" class="p-2.5 rounded-xl border border-forestCharcoal/15 hover:bg-forestCharcoal/5 flex flex-col items-center gap-1.5 transition-all">
+                <span class="w-5 h-5 rounded-full bg-[#7A624E] border border-white"></span>
+                <span class="text-xs font-medium text-forestCharcoal">어스 브라운</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quantity & Pricing Summary -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+          <div class="space-y-2">
+            <label class="block text-xs font-semibold text-forestCharcoal">수량 선택 (과도한 대량 구매 지양)</label>
+            <div class="flex items-center gap-3">
+              <button onclick="adjustQty(-1)" class="w-10 h-10 rounded-full border border-forestCharcoal/20 flex items-center justify-center text-forestCharcoal font-bold hover:bg-forestCharcoal/5 transition-colors">−</button>
+              <span id="orderQty" class="text-xl font-bold font-serif text-forestCharcoal w-8 text-center tabular-nums">1</span>
+              <button onclick="adjustQty(1)" class="w-10 h-10 rounded-full border border-forestCharcoal/20 flex items-center justify-center text-forestCharcoal font-bold hover:bg-forestCharcoal/5 transition-colors">+</button>
+              <span class="text-xs text-forestCharcoal/50 ml-2">* 1인 1개 구매 권장</span>
+            </div>
+          </div>
+
+          <div class="space-y-2 text-right">
+            <div class="text-xs text-forestCharcoal/60">배송비: <span class="text-sageGreen font-semibold">0원 (전 품목 친환경 종이 완충 무료 배송)</span></div>
+            <div class="text-sm text-forestCharcoal/80">총 결제 금액:</div>
+            <div class="text-3xl font-serif font-bold text-forestCharcoal">
+              <span id="orderTotalPrice" class="tabular-nums">29,000</span>원
+            </div>
+          </div>
+        </div>
+
+        <!-- Saved Custom Engraving Summary Banner inside Order Section -->
+        <div id="orderCustomSummaryBanner" class="hidden p-4 sm:p-5 rounded-2xl bg-warmCream border border-sageGreen/30 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs">
+          <div class="space-y-1.5">
+            <div class="inline-flex items-center gap-1.5 font-bold text-sageDark">
+              <span>✨ 나만의 커스텀 레이저 각인 반영됨 (무료 맞춤 제작)</span>
+            </div>
+            <div id="orderCustomSummaryDetails" class="flex flex-wrap gap-x-4 gap-y-1 text-forestCharcoal/80"></div>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <a href="#craft" class="px-3 py-1.5 rounded-full border border-forestCharcoal/20 bg-white hover:bg-[#FAF7F2] text-forestCharcoal font-medium transition-colors">스튜디오 수정</a>
+            <button type="button" onclick="clearSavedCraftForOrder()" class="px-3 py-1.5 rounded-full border border-forestCharcoal/15 text-forestCharcoal/65 hover:text-forestCharcoal transition-colors cursor-pointer">각인 해제</button>
+          </div>
+        </div>
+
+        <!-- Order Action Button -->
+        <div class="pt-4">
+          <button onclick="openOrderConfirmModal()" class="w-full py-4 bg-sageGreen hover:bg-sageDark text-white text-base font-bold rounded-2xl shadow-md hover:shadow-lg transition-all duration-200 flex items-center justify-center gap-2 group cursor-pointer">
+            <span>주문 진행하기</span>
+            <span class="text-white/70 text-sm font-normal hidden sm:inline">| 지속가능한 습관 시작</span>
+            <svg class="w-5 h-5 ml-1 transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="py-12 border-t border-forestCharcoal/10 bg-warmCream text-forestCharcoal/70 text-xs">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="space-y-1 text-center md:text-left">
+        <div class="font-serif font-bold text-forestCharcoal text-base">SLOWAVE (슬로웨이브)</div>
+        <p>“오늘의 작은 선택, 내일의 더 나은 일상” · 가상 친환경 라이프스타일 프로젝트</p>
+        <p class="text-[11px] text-forestCharcoal/50">AI & 아트코딩과 윤리 과제 산출물 · 텀블러 수명 연장 지능형 가이드</p>
+      </div>
+
+      <div class="flex items-center gap-6">
+        <a href="#hero" class="hover:text-forestCharcoal transition-colors">맨 위로 이동</a>
+        <a href="#concept" class="hover:text-forestCharcoal transition-colors">기술 스펙</a>
+        <a href="#sustainability" class="hover:text-forestCharcoal transition-colors">습관 계산기</a>
+        <a href="#shop" class="hover:text-forestCharcoal transition-colors">주문하기</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= 1단계: 주문 확인 모달 (Confirmation Modal) ================= -->
+  <div id="orderConfirmModal" onclick="closeModalOnBackdrop(event, 'orderConfirmModal')" class="fixed inset-0 z-50 bg-stone-900/40 backdrop-blur-sm hidden flex items-center justify-center p-4 transition-opacity">
+    <div class="bg-warmCream max-w-md w-full rounded-3xl p-7 sm:p-8 border border-forestCharcoal/15 shadow-2xl space-y-6 break-keep relative animate-in fade-in zoom-in-95 duration-200">
+      <button onclick="closeOrderConfirmModal()" aria-label="닫기" class="absolute top-6 right-6 text-forestCharcoal/40 hover:text-forestCharcoal text-lg font-bold w-8 h-8 rounded-full flex items-center justify-center hover:bg-forestCharcoal/5 transition-colors">✕</button>
+
+      <!-- Modal Header -->
+      <div class="text-center space-y-1.5 pt-1">
+        <span class="inline-block px-3 py-1 bg-sageGreen/15 text-sageGreen text-xs font-semibold rounded-full mb-1">주문 확인 (1단계 / 2단계)</span>
+        <h3 class="text-2xl font-serif font-bold text-forestCharcoal">주문을 계속 진행하시겠습니까?</h3>
+        <p class="text-xs text-forestCharcoal/70">선택하신 옵션과 주문 내역을 확인해 주세요.</p>
+      </div>
+
+      <!-- Order Summary Card -->
+      <div class="p-4 sm:p-5 bg-white/85 rounded-2xl border border-forestCharcoal/10 space-y-3.5">
+        <div class="flex items-center gap-3.5 pb-3 border-b border-forestCharcoal/10">
+          <div class="w-14 h-18 rounded-xl overflow-hidden bg-[#FAF7F2] border border-forestCharcoal/10 flex-shrink-0 shadow-inner">
+            <img id="confirmModalThumb" src="/assets/images/tumbler_sage_green.png" alt="선택한 텀블러" class="w-full h-full object-cover">
+          </div>
+          <div class="space-y-0.5">
+            <div class="text-xs font-bold text-forestCharcoal">SLOWAVE Daily Tumbler (500mL)</div>
+            <div class="text-[11px] text-forestCharcoal/60">STS 304 이중벽 진공 단열 보온·보냉</div>
+            <div class="text-xs font-serif font-semibold text-sageGreen pt-0.5">단품 29,000원</div>
+          </div>
+        </div>
+
+        <div class="space-y-2 text-xs text-forestCharcoal/80">
+          <div class="flex items-center justify-between">
+            <span class="text-forestCharcoal/60">선택 색상</span>
+            <div class="flex items-center gap-1.5 font-semibold text-forestCharcoal">
+              <span id="confirmModalDot" class="w-3.5 h-3.5 rounded-full border border-black/10 inline-block bg-[#5E6D58]"></span>
+              <span id="confirmModalColor">세이지 그린</span>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between">
+            <span class="text-forestCharcoal/60">주문 수량</span>
+            <span id="confirmModalQty" class="font-semibold text-forestCharcoal">1개</span>
+          </div>
+
+          <div class="flex items-center justify-between">
+            <span class="text-forestCharcoal/60">배송 방법</span>
+            <span class="text-sageGreen font-semibold">친환경 무료 배송 (0원)</span>
+          </div>
+
+          <div id="confirmModalCustomBox" class="hidden p-2.5 rounded-xl bg-warmCream border border-sageGreen/25 space-y-1 text-[11px]">
+            <div class="flex items-center justify-between font-bold text-sageDark">
+              <span>커스텀 레이저 각인</span>
+              <span>무료 맞춤 적용</span>
+            </div>
+            <div id="confirmModalCustomText" class="text-forestCharcoal/80"></div>
+          </div>
+
+          <div class="flex items-center justify-between pt-2.5 border-t border-forestCharcoal/10 text-sm font-bold text-forestCharcoal">
+            <span>최종 결제 예정 금액</span>
+            <span class="font-serif text-lg text-forestCharcoal">
+              <span id="confirmModalPrice" class="tabular-nums">29,000</span>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ethical message banner -->
+      <div class="p-3 bg-sageGreen/10 rounded-xl text-[11px] text-forestCharcoal/80 flex items-start gap-2">
+        <svg class="w-4 h-4 text-sageGreen flex-shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+        <span>SLOWAVE는 불필요한 과소비를 지양하며, 소중한 텀블러 하나를 오래 사용하는 지속 가능한 습관을 권장합니다.</span>
+      </div>
+
+      <!-- Modal Buttons: 취소하고 돌아가기 / 확인 및 주문 완료 -->
+      <div class="flex gap-2.5 pt-1">
+        <button onclick="closeOrderConfirmModal()" class="flex-1 py-3.5 px-3 bg-white hover:bg-[#FAF7F2] active:bg-[#F0EBE1] border border-forestCharcoal/20 text-forestCharcoal text-xs sm:text-sm font-semibold rounded-xl transition-colors cursor-pointer">
+          취소하고 돌아가기
+        </button>
+        <button onclick="confirmAndProceedToSuccess()" class="flex-1 py-3.5 px-3 bg-sageGreen hover:bg-sageDark active:bg-[#4C5B48] text-white text-xs sm:text-sm font-bold rounded-xl shadow-md hover:shadow-lg transition-all cursor-pointer flex items-center justify-center gap-1.5">
+          <span>확인 및 주문 완료</span>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 2단계: 최종 주문 완료 모달 (Completion Modal) ================= -->
+  <div id="orderSuccessModal" onclick="closeModalOnBackdrop(event, 'orderSuccessModal')" class="fixed inset-0 z-50 bg-stone-900/40 backdrop-blur-sm hidden flex items-center justify-center p-4 transition-opacity">
+    <div class="bg-warmCream max-w-md w-full rounded-3xl p-7 sm:p-8 border border-forestCharcoal/15 shadow-2xl space-y-6 break-keep relative animate-in fade-in zoom-in-95 duration-200">
+      <button onclick="closeOrderSuccessModal()" aria-label="닫기" class="absolute top-6 right-6 text-forestCharcoal/40 hover:text-forestCharcoal text-lg font-bold w-8 h-8 rounded-full flex items-center justify-center hover:bg-forestCharcoal/5 transition-colors">✕</button>
+
+      <div class="text-center space-y-2">
+        <div class="w-14 h-14 bg-sageGreen/15 text-sageGreen rounded-full flex items-center justify-center mx-auto mb-1">
+          <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12" />
+          </svg>
+        </div>
+        <h3 class="text-2xl font-serif font-bold text-forestCharcoal">주문이 정상적으로 접수되었습니다</h3>
+        <p class="text-xs text-sageGreen font-semibold">가상 쇼핑몰 주문 시뮬레이션 완료</p>
+      </div>
+
+      <!-- Warm Brand Message -->
+      <div class="p-4 bg-sageGreen/10 rounded-2xl border border-sageGreen/20 text-xs text-forestCharcoal/85 leading-relaxed space-y-1">
+        <p class="font-bold text-sageDark">“SLOWAVE와 함께 오래가는 습관을 시작해 주셔서 감사합니다.”</p>
+        <p>일회용품 없는 지속 가능한 일상을 응원합니다. 하나의 텀블러와 함께 오래도록 편안하고 단정한 하루를 누려보세요.</p>
+      </div>
+
+      <!-- Order Details Card -->
+      <div class="p-5 bg-white/85 rounded-2xl border border-forestCharcoal/10 space-y-2.5 text-xs text-forestCharcoal/80">
+        <div class="flex justify-between">
+          <span class="text-forestCharcoal/60">주문 번호</span>
+          <span id="successModalOrderNo" class="font-mono font-semibold text-forestCharcoal">#SW-2026-8812</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-forestCharcoal/60">선택 제품</span>
+          <span class="font-semibold text-forestCharcoal">SLOWAVE Daily Tumbler (500mL)</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-forestCharcoal/60">최종 색상</span>
+          <span id="successModalColor" class="font-bold text-sageGreen">세이지 그린</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-forestCharcoal/60">최종 수량</span>
+          <span id="successModalQty" class="font-semibold text-forestCharcoal">1개</span>
+        </div>
+        <div id="successModalCustomRow" class="hidden flex justify-between gap-4">
+          <span class="text-forestCharcoal/60 shrink-0">커스텀 각인</span>
+          <span id="successModalCustomText" class="font-semibold text-sageDark text-right"></span>
+        </div>
+        <div class="flex justify-between pt-2 border-t border-forestCharcoal/10 text-sm font-bold text-forestCharcoal">
+          <span>최종 결제 금액</span>
+          <span id="successModalPrice" class="font-serif text-base text-forestCharcoal">29,000원</span>
+        </div>
+        <div class="pt-1 text-[11px] text-sageDark">
+          📦 100% 무표백 크라프트 박스 & 종이 테이프로 안전하게 배송됩니다.
+        </div>
+      </div>
+
+      <button onclick="closeOrderSuccessModal()" class="w-full py-3.5 bg-sageGreen hover:bg-sageDark text-white text-sm font-bold rounded-xl shadow transition-colors cursor-pointer">
+        확인 / 닫기
+      </button>
+    </div>
+  </div>
+
+  <!-- ================= 리퍼브 신청 2단계 최종 확인 및 결제 모달 ================= -->
+  <div id="refurbishModal" onclick="closeModalOnBackdrop(event, 'refurbishModal')" class="fixed inset-0 z-50 bg-stone-900/40 backdrop-blur-sm hidden flex items-center justify-center p-4 transition-opacity">
+    <div class="bg-warmCream max-w-md w-full rounded-3xl p-7 sm:p-8 border border-forestCharcoal/15 shadow-2xl space-y-6 break-keep relative animate-in fade-in zoom-in-95 duration-200">
+      <button onclick="closeRefurbishModal()" aria-label="닫기" class="absolute top-6 right-6 text-forestCharcoal/40 hover:text-forestCharcoal text-lg font-bold w-8 h-8 rounded-full flex items-center justify-center hover:bg-forestCharcoal/5 transition-colors cursor-pointer">✕</button>
+
+      <!-- Step 1: Confirmation & Receipt View -->
+      <div id="refurbStepConfirm" class="space-y-6 transition-all duration-200">
+        <div class="text-center space-y-2 pt-1">
+          <div class="w-12 h-12 bg-sageGreen/15 text-sageGreen rounded-full flex items-center justify-center mx-auto mb-1">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <h3 class="text-2xl font-serif font-bold text-forestCharcoal">정말 이렇게 수선하시겠습니까?</h3>
+          <p class="text-xs sm:text-sm text-forestCharcoal/75 leading-relaxed">
+            새 제품을 구매하는 대신, 가지고 계신 텀블러에 새로운 숨을 불어넣는 현명한 순환의 선택입니다.
+          </p>
+        </div>
+
+        <!-- Receipt Style Summary List -->
+        <div class="p-5 bg-white/85 rounded-2xl border border-forestCharcoal/12 shadow-2xs space-y-3 text-xs text-forestCharcoal/85">
+          <div class="flex items-center justify-between pb-2 border-b border-dashed border-forestCharcoal/15">
+            <span class="font-bold text-forestCharcoal tracking-wide uppercase text-[11px]">Refurbish Receipt</span>
+            <span id="refurbConfirmCount" class="text-[11px] text-sageGreen font-semibold">선택 0건</span>
+          </div>
+
+          <div id="refurbConfirmItems" class="space-y-2"></div>
+
+          <div class="flex items-baseline justify-between pt-3 border-t border-dashed border-forestCharcoal/20 text-sm font-bold text-forestCharcoal">
+            <span>총 예상 수선 비용</span>
+            <span id="refurbConfirmPrice" class="font-serif text-xl text-sageGreen tabular-nums">0원</span>
+          </div>
+        </div>
+
+        <!-- Circular Impact Notice -->
+        <div class="p-3.5 bg-sageGreen/10 rounded-2xl border border-sageGreen/25 flex items-start gap-2.5 text-xs text-forestCharcoal/85 leading-relaxed">
+          <svg class="w-4 h-4 text-sageGreen shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+          <span>이 수선을 통해 <strong class="font-semibold text-sageDark">약 85%의 자원이 절약</strong>되며, 텀블러의 수명이 <strong class="font-semibold text-sageDark">+3년 연장</strong>됩니다.</span>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="flex gap-2.5 pt-1">
+          <button type="button" onclick="closeRefurbishModal()" class="flex-1 py-3.5 px-3 bg-white hover:bg-[#FAF7F2] active:bg-[#F0EBE1] border border-forestCharcoal/20 text-forestCharcoal text-xs sm:text-sm font-semibold rounded-xl transition-colors cursor-pointer">
+            취소 (돌아가기)
+          </button>
+          <button type="button" onclick="confirmRefurbishPayment()" class="flex-[1.35] py-3.5 px-3 bg-sageGreen hover:bg-sageDark active:bg-[#4C5B48] text-white text-xs sm:text-sm font-bold rounded-xl shadow-md hover:shadow-lg transition-all cursor-pointer flex items-center justify-center gap-1.5">
+            <span>네, 수선 및 결제 진행하기</span>
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Step 2: Payment & Application Complete View -->
+      <div id="refurbStepComplete" class="hidden space-y-6 transition-all duration-300">
+        <div class="text-center space-y-2.5 pt-1">
+          <div class="w-14 h-14 bg-sageGreen/15 text-sageGreen rounded-full flex items-center justify-center mx-auto mb-1">
+            <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+          </div>
+          <h3 class="text-2xl font-serif font-bold text-forestCharcoal">리퍼브 접수 및 결제가 완료되었습니다</h3>
+          <p class="text-xs sm:text-sm text-sageDark font-medium leading-relaxed">지정하신 주소로 수거 키트가 발송됩니다.</p>
+        </div>
+
+        <div class="p-4 bg-sageGreen/10 rounded-2xl border border-sageGreen/20 text-xs text-forestCharcoal/85 leading-relaxed space-y-1">
+          <p class="font-bold text-sageDark">“SLOWAVE의 순환 공방과 함께해 주셔서 감사합니다.”</p>
+          <p>이 수선을 통해 약 85%의 자원이 절약되며, 텀블러의 수명이 +3년 연장됩니다. 수거 키트가 도착하면 텀블러를 담아 편하게 보내주세요.</p>
+        </div>
+
+        <div class="p-5 bg-white/85 rounded-2xl border border-forestCharcoal/10 space-y-2.5 text-xs text-forestCharcoal/80">
+          <div class="flex justify-between">
+            <span class="text-forestCharcoal/60">접수 번호</span>
+            <span id="refurbModalNo" class="font-mono font-semibold text-forestCharcoal">#RF-2026-1024</span>
+          </div>
+          <div id="refurbModalItems" class="space-y-1.5 pt-2 border-t border-dashed border-forestCharcoal/15"></div>
+          <div class="flex justify-between pt-2.5 border-t border-forestCharcoal/10 text-sm font-bold text-forestCharcoal">
+            <span>최종 결제 금액</span>
+            <span id="refurbModalPrice" class="font-serif text-base text-forestCharcoal tabular-nums">0원</span>
+          </div>
+          <div class="pt-1 text-[11px] text-sageDark">
+            📦 1~2영업일 내 친환경 크라프트 왕복 수거 키트가 발송됩니다.
+          </div>
+        </div>
+
+        <button type="button" onclick="closeRefurbishModal()" class="w-full py-3.5 bg-sageGreen hover:bg-sageDark text-white text-sm font-bold rounded-xl shadow transition-colors cursor-pointer">
+          확인 / 닫기
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= JAVASCRIPT: ART CODING & INTERACTION ================= -->
+  <script>
+    /* 1. GENERATIVE SLOW WAVE CANVAS */
+    const canvas = document.getElementById('waveCanvas');
+    const ctx = canvas.getContext('2d');
+    let width = 0;
+    let height = 0;
+    let targetMouse = { x: 0, y: 0 };
+    let currentMouse = { x: 0, y: 0 };
+    let step = 0;
+
+    function resizeCanvas() {
+      const hero = document.getElementById('hero');
+      const dpr = window.devicePixelRatio || 1;
+      width = hero.clientWidth;
+      height = hero.clientHeight;
+      canvas.width = width * dpr;
+      canvas.height = height * dpr;
+      ctx.scale(dpr, dpr);
+      if (targetMouse.x === 0 && targetMouse.y === 0) {
+        targetMouse.x = width * 0.5;
+        targetMouse.y = height * 0.5;
+        currentMouse.x = targetMouse.x;
+        currentMouse.y = targetMouse.y;
+      }
+    }
+
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    window.addEventListener('mousemove', (e) => {
+      const rect = canvas.getBoundingClientRect();
+      targetMouse.x = e.clientX - rect.left;
+      targetMouse.y = e.clientY - rect.top;
+    });
+
+    window.addEventListener('touchmove', (e) => {
+      if (e.touches.length > 0) {
+        const rect = canvas.getBoundingClientRect();
+        targetMouse.x = e.touches[0].clientX - rect.left;
+        targetMouse.y = e.touches[0].clientY - rect.top;
+      }
+    }, { passive: true });
+
+    const waves = [
+      { frequency: 0.0035, amplitude: 45, speed: 0.016, color: 'rgba(117, 136, 112, 0.16)', yOffsetRatio: 0.58 },
+      { frequency: 0.005, amplitude: 35, speed: -0.02, color: 'rgba(215, 197, 167, 0.22)', yOffsetRatio: 0.65 },
+      { frequency: 0.0028, amplitude: 55, speed: 0.012, color: 'rgba(117, 136, 112, 0.10)', yOffsetRatio: 0.72 }
+    ];
+
+    function drawWaves() {
+      ctx.clearRect(0, 0, width, height);
+      currentMouse.x += (targetMouse.x - currentMouse.x) * 0.05;
+      currentMouse.y += (targetMouse.y - currentMouse.y) * 0.05;
+      const mouseInfluenceX = (currentMouse.x / width - 0.5);
+      const mouseInfluenceY = (currentMouse.y / height - 0.5);
+      step += 1;
+
+      waves.forEach((w) => {
+        ctx.beginPath();
+        ctx.fillStyle = w.color;
+        const baseY = height * w.yOffsetRatio + mouseInfluenceY * 50;
+        ctx.moveTo(0, height);
+        for (let x = 0; x <= width; x += 6) {
+          const distToMouse = Math.abs(x - currentMouse.x) / width;
+          const interactiveSwell = Math.sin(distToMouse * Math.PI) * (mouseInfluenceY * 25);
+          const y = baseY +
+            Math.sin(x * w.frequency + step * w.speed + mouseInfluenceX * 2) * w.amplitude +
+            Math.cos(x * (w.frequency * 0.6) + step * (w.speed * 0.8)) * (w.amplitude * 0.3) +
+            interactiveSwell;
+          ctx.lineTo(x, y);
+        }
+        ctx.lineTo(width, height);
+        ctx.closePath();
+        ctx.fill();
+      });
+      requestAnimationFrame(drawWaves);
+    }
+    drawWaves();
+
+    /* 2. REAL PRODUCT IMAGES DATA & DYNAMIC TRANSITION */
+    const PRODUCT_IMAGES = {
+      sage: {
+        name: '세이지 그린',
+        hex: '#5E6D58',
+        src: '/assets/images/tumbler_sage_green.png'
+      },
+      oat: {
+        name: '오트 크림',
+        hex: '#E3DDD0',
+        src: '/assets/images/tumbler_oat_cream.png'
+      },
+      earth: {
+        name: '어스 브라운',
+        hex: '#7A624E',
+        src: '/assets/images/tumbler_earth_brown.png'
+      }
+    };
+
+    let currentColorKey = 'sage';
+
+    function changeColor(colorKey) {
+      if (!PRODUCT_IMAGES[colorKey]) return;
+      currentColorKey = colorKey;
+      const data = PRODUCT_IMAGES[colorKey];
+
+      // Fade out images smoothly (0.3s)
+      const heroImg = document.getElementById('heroTumblerImg');
+      const previewImg = document.getElementById('colorPreviewTumblerImg');
+      const orderThumbImg = document.getElementById('orderTumblerThumbImg');
+
+      [heroImg, previewImg].forEach(img => {
+        if (img) img.style.opacity = '0.3';
+      });
+
+      setTimeout(() => {
+        if (heroImg) {
+          heroImg.src = data.src;
+          heroImg.alt = 'SLOWAVE 데일리 텀블러 ' + data.name;
+          heroImg.style.opacity = '1';
+        }
+        if (previewImg) {
+          previewImg.src = data.src;
+          previewImg.alt = 'SLOWAVE 데일리 텀블러 ' + data.name;
+          previewImg.style.opacity = '1';
+        }
+        if (orderThumbImg) {
+          orderThumbImg.src = data.src;
+        }
+      }, 150);
+
+      // Update Hero Label & Craft Studio Color Label
+      document.getElementById('heroColorName').textContent = data.name;
+      const craftColLabel = document.getElementById('craftColorName');
+      if (craftColLabel) craftColLabel.textContent = data.name;
+
+      // Update Craft Studio Color Chips
+      ['sage', 'oat', 'earth'].forEach(k => {
+        const cc = document.getElementById('craft-chip-' + k);
+        if (!cc) return;
+        cc.classList.remove('ring-2', 'ring-offset-2', 'ring-sageGreen');
+        cc.classList.add('ring-1', 'ring-forestCharcoal/20');
+      });
+      const activeCraftChip = document.getElementById('craft-chip-' + colorKey);
+      if (activeCraftChip) {
+        activeCraftChip.classList.add('ring-2', 'ring-offset-2', 'ring-sageGreen');
+        activeCraftChip.classList.remove('ring-1', 'ring-forestCharcoal/20');
+      }
+      if (typeof renderCraftPreview === 'function') renderCraftPreview();
+
+      // Update Section 3 Color Cards
+      const cardSage = document.getElementById('btn-sage');
+      const cardOat = document.getElementById('btn-oat');
+      const cardEarth = document.getElementById('btn-earth');
+
+      [cardSage, cardOat, cardEarth].forEach(c => {
+        c.classList.remove('border-2', 'border-sageGreen', 'bg-white/80', 'shadow-sm');
+        c.classList.add('border', 'border-forestCharcoal/15', 'bg-white/40');
+      });
+
+      if (colorKey === 'sage') {
+        cardSage.classList.add('border-2', 'border-sageGreen', 'bg-white/80', 'shadow-sm');
+        cardSage.classList.remove('border-forestCharcoal/15', 'bg-white/40');
+      } else if (colorKey === 'oat') {
+        cardOat.classList.add('border-2', 'border-sageGreen', 'bg-white/80', 'shadow-sm');
+        cardOat.classList.remove('border-forestCharcoal/15', 'bg-white/40');
+      } else if (colorKey === 'earth') {
+        cardEarth.classList.add('border-2', 'border-sageGreen', 'bg-white/80', 'shadow-sm');
+        cardEarth.classList.remove('border-forestCharcoal/15', 'bg-white/40');
+      }
+
+      // Update Hero chips
+      const heroChipSage = document.getElementById('hero-chip-sage');
+      const heroChipOat = document.getElementById('hero-chip-oat');
+      const heroChipEarth = document.getElementById('hero-chip-earth');
+
+      [heroChipSage, heroChipOat, heroChipEarth].forEach(h => {
+        h.classList.remove('ring-2', 'ring-offset-2', 'ring-sageGreen');
+        h.classList.add('ring-1', 'ring-forestCharcoal/20');
+      });
+
+      const currentHeroChip = document.getElementById('hero-chip-' + colorKey);
+      if (currentHeroChip) {
+        currentHeroChip.classList.add('ring-2', 'ring-offset-2', 'ring-sageGreen');
+        currentHeroChip.classList.remove('ring-1', 'ring-forestCharcoal/20');
+      }
+
+      // Update Order Chips
+      const chipSage = document.getElementById('order-chip-sage');
+      const chipOat = document.getElementById('order-chip-oat');
+      const chipEarth = document.getElementById('order-chip-earth');
+
+      [chipSage, chipOat, chipEarth].forEach(b => {
+        b.classList.remove('border-2', 'border-sageGreen', 'bg-sageGreen/10');
+        b.classList.add('border', 'border-forestCharcoal/15');
+      });
+
+      if (colorKey === 'sage') {
+        chipSage.classList.add('border-2', 'border-sageGreen', 'bg-sageGreen/10');
+        chipSage.classList.remove('border-forestCharcoal/15');
+      } else if (colorKey === 'oat') {
+        chipOat.classList.add('border-2', 'border-sageGreen', 'bg-sageGreen/10');
+        chipOat.classList.remove('border-forestCharcoal/15');
+      } else if (colorKey === 'earth') {
+        chipEarth.classList.add('border-2', 'border-sageGreen', 'bg-sageGreen/10');
+        chipEarth.classList.remove('border-forestCharcoal/15');
+      }
+    }
+
+    /* 3. ECO HABIT TRACKER & AI ECOSYSTEM RESONANCE CANVAS */
+    const habitSlider = document.getElementById('habitSlider');
+    const sliderDaysVal = document.getElementById('sliderDaysVal');
+    const savedCupsCount = document.getElementById('savedCupsCount');
+    const cupHeightMeters = document.getElementById('cupHeightMeters');
+    const ecoStageLabel = document.getElementById('ecoStageLabel');
+    const ecoCanvasHint = document.getElementById('ecoCanvasHint');
+
+    let currentHabitDays = 5;
+
+    function updateEcoStatusUI() {
+      if (ecoStageLabel) {
+        ecoStageLabel.textContent =
+          currentHabitDays <= 2 ? '새싹 발아기' :
+          currentHabitDays <= 4 ? '작은 숲 형성' : '완전한 순환 생태계';
+      }
+      if (ecoCanvasHint) {
+        ecoCanvasHint.textContent =
+          currentHabitDays >= 4 ? '커서를 올려 반딧불이 모으기' : '주 4일 이상 시 반딧불이 출현';
+      }
+    }
+
+    habitSlider.addEventListener('input', (e) => {
+      const days = parseInt(e.target.value, 10);
+      currentHabitDays = days;
+      sliderDaysVal.textContent = days;
+      const cups = days * 52;
+      savedCupsCount.textContent = cups.toLocaleString();
+      cupHeightMeters.textContent = (cups * 0.1).toFixed(1);
+      updateEcoStatusUI();
+    });
+
+    (function initEcoResonanceCanvas() {
+      const ecoCanvas = document.getElementById('ecoResonanceCanvas');
+      if (!ecoCanvas) return;
+      const ectx = ecoCanvas.getContext('2d');
+      let ew = 0;
+      let eh = 236;
+      let curGrowth = currentHabitDays / 7;
+      let etime = 0;
+      const ePointer = { x: 0, y: 0, active: false };
+
+      const eBoids = Array.from({ length: 28 }, (_, i) => ({
+        x: 40 + ((i * 73) % 320),
+        y: 35 + ((i * 47) % 150),
+        vx: (Math.random() - 0.5) * 0.9,
+        vy: (Math.random() - 0.5) * 0.7,
+        phase: Math.random() * Math.PI * 2,
+        size: 1.6 + Math.random() * 1.8,
+        alpha: 0
+      }));
+
+      function resizeEco() {
+        const parent = ecoCanvas.parentElement;
+        if (!parent) return;
+        const dpr = window.devicePixelRatio || 1;
+        ew = parent.clientWidth;
+        eh = 236;
+        ecoCanvas.width = ew * dpr;
+        ecoCanvas.height = eh * dpr;
+        ecoCanvas.style.width = ew + 'px';
+        ecoCanvas.style.height = eh + 'px';
+        ectx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      resizeEco();
+      window.addEventListener('resize', resizeEco);
+
+      ecoCanvas.addEventListener('mousemove', (e) => {
+        const rect = ecoCanvas.getBoundingClientRect();
+        ePointer.x = e.clientX - rect.left;
+        ePointer.y = e.clientY - rect.top;
+        ePointer.active = true;
+      });
+      ecoCanvas.addEventListener('mouseleave', () => { ePointer.active = false; });
+      ecoCanvas.addEventListener('touchmove', (e) => {
+        if (e.touches.length === 0) return;
+        const rect = ecoCanvas.getBoundingClientRect();
+        ePointer.x = e.touches[0].clientX - rect.left;
+        ePointer.y = e.touches[0].clientY - rect.top;
+        ePointer.active = true;
+      }, { passive: true });
+      ecoCanvas.addEventListener('touchend', () => { ePointer.active = false; });
+
+      function lerpN(a, b, t) { return a + (b - a) * t; }
+
+      function drawEcoLeaf(x, y, angle, size, shift) {
+        if (size <= 1.2) return;
+        ectx.save();
+        ectx.translate(x, y);
+        ectx.rotate(angle);
+        ectx.beginPath();
+        ectx.ellipse(size * 0.55, 0, size, size * 0.42, 0, 0, Math.PI * 2);
+        ectx.fillStyle = shift > 0.5 ? 'rgb(146,168,138)' : 'rgb(117,136,112)';
+        ectx.globalAlpha = 0.88;
+        ectx.fill();
+        ectx.restore();
+      }
+
+      function drawEcoBranch(x, y, len, angle, depth, maxD, seed, opScale) {
+        if (depth <= 0 || len < 3) return;
+        const sway = Math.sin(etime * 0.0017 + depth * 0.65 + seed) * (0.022 + (maxD - depth) * 0.011);
+        const curA = angle + sway;
+        const x2 = x + Math.cos(curA) * len;
+        const y2 = y + Math.sin(curA) * len;
+
+        ectx.save();
+        ectx.beginPath();
+        ectx.moveTo(x, y);
+        ectx.lineTo(x2, y2);
+        ectx.lineCap = 'round';
+        ectx.lineWidth = Math.max(1, depth * 1.15);
+        ectx.strokeStyle = 'rgb(91,109,86)';
+        ectx.globalAlpha = opScale * (0.72 + (depth / maxD) * 0.28);
+        ectx.stroke();
+        ectx.restore();
+
+        if (depth <= 2) {
+          drawEcoLeaf(x2, y2, curA - 0.35, 5.5 + (2 - depth) * 1.6, seed % 1);
+          drawEcoLeaf(x2, y2, curA + 0.4, 5.0 + (2 - depth) * 1.4, (seed * 1.7) % 1);
+        }
+        if (depth > 1) {
+          const spread = 0.36 + (seed % 0.14);
+          drawEcoBranch(x2, y2, len * 0.72, curA - spread, depth - 1, maxD, seed + 1.3, opScale);
+          drawEcoBranch(x2, y2, len * 0.72, curA + spread * 0.92, depth - 1, maxD, seed + 2.7, opScale);
+        }
+      }
+
+      function tickEco() {
+        etime += 16;
+        curGrowth = lerpN(curGrowth, currentHabitDays / 7, 0.06);
+
+        ectx.clearRect(0, 0, ew, eh);
+        const bg = ectx.createLinearGradient(0, 0, 0, eh);
+        bg.addColorStop(0, 'rgb(241,236,224)');
+        bg.addColorStop(1, 'rgb(214,223,207)');
+        ectx.fillStyle = bg;
+        ectx.fillRect(0, 0, ew, eh);
+
+        const glow = ectx.createRadialGradient(ew * 0.5, eh * 0.45, 10, ew * 0.5, eh * 0.45, ew * 0.55);
+        glow.addColorStop(0, 'rgba(255,250,232,0.42)');
+        glow.addColorStop(1, 'rgba(255,255,255,0)');
+        ectx.fillStyle = glow;
+        ectx.fillRect(0, 0, ew, eh);
+
+        ectx.beginPath();
+        ectx.moveTo(0, eh);
+        ectx.lineTo(0, eh - 24);
+        ectx.quadraticCurveTo(ew * 0.5, eh - 42, ew, eh - 22);
+        ectx.lineTo(ew, eh);
+        ectx.closePath();
+        ectx.fillStyle = 'rgb(117,136,112)';
+        ectx.globalAlpha = 0.25;
+        ectx.fill();
+        ectx.globalAlpha = 1;
+
+        const dLv = Math.max(3, Math.min(6, Math.round(2.5 + curGrowth * 3.5)));
+        const baseY = eh - 22;
+        drawEcoBranch(ew * 0.5, baseY, 28 + curGrowth * 30, -Math.PI / 2, dLv, dLv, 0.4, 1);
+
+        if (curGrowth > 0.3) {
+          const ss = Math.min(1, (curGrowth - 0.3) / 0.3);
+          const sd = Math.max(2, dLv - 1);
+          drawEcoBranch(ew * 0.28, baseY + 2, (18 + curGrowth * 18) * ss, -Math.PI / 2 - 0.14, sd, sd, 1.9, ss * 0.9);
+          drawEcoBranch(ew * 0.72, baseY + 2, (18 + curGrowth * 18) * ss, -Math.PI / 2 + 0.14, sd, sd, 3.1, ss * 0.9);
+        }
+        if (curGrowth > 0.62) {
+          const os = Math.min(1, (curGrowth - 0.62) / 0.35);
+          const od = Math.max(2, dLv - 2);
+          drawEcoBranch(ew * 0.13, baseY + 6, (14 + curGrowth * 13) * os, -Math.PI / 2 - 0.2, od, od, 4.4, os * 0.8);
+          drawEcoBranch(ew * 0.87, baseY + 6, (14 + curGrowth * 13) * os, -Math.PI / 2 + 0.2, od, od, 5.7, os * 0.8);
+        }
+
+        const activeCount = currentHabitDays >= 4 ? Math.min(eBoids.length, 10 + (currentHabitDays - 3) * 4) : 0;
+        for (let i = 0; i < eBoids.length; i++) {
+          const b = eBoids[i];
+          const alive = i < activeCount;
+          b.alpha = lerpN(b.alpha, alive ? 1 : 0, 0.05);
+          if (b.alpha < 0.02) continue;
+
+          b.phase += 0.035;
+          b.vx += Math.cos(b.phase) * 0.025 + (ew * 0.5 - b.x) * 0.00045;
+          b.vy += Math.sin(b.phase * 0.9) * 0.022 + (eh * 0.45 - b.y) * 0.00045;
+          if (ePointer.active) {
+            const dx = ePointer.x - b.x;
+            const dy = ePointer.y - b.y;
+            const dist = Math.hypot(dx, dy);
+            if (dist > 8 && dist < 170) {
+              b.vx += (dx / dist) * 0.085;
+              b.vy += (dy / dist) * 0.085;
+            }
+          }
+          b.vx *= 0.96;
+          b.vy *= 0.96;
+          const sp = Math.hypot(b.vx, b.vy);
+          if (sp > 1.8) { b.vx = (b.vx / sp) * 1.8; b.vy = (b.vy / sp) * 1.8; }
+          b.x += b.vx;
+          b.y += b.vy;
+          if (b.x < 10) { b.x = 10; b.vx = Math.abs(b.vx); }
+          if (b.x > ew - 10) { b.x = ew - 10; b.vx = -Math.abs(b.vx); }
+          if (b.y < 14) { b.y = 14; b.vy = Math.abs(b.vy); }
+          if (b.y > eh - 20) { b.y = eh - 20; b.vy = -Math.abs(b.vy); }
+
+          if (b.alpha > 0.03) {
+            const pulse = 0.65 + 0.35 * Math.sin(etime * 0.005 + b.phase * 2);
+            const a = b.alpha * pulse;
+            const rad = b.size * 3.5;
+            const pg = ectx.createRadialGradient(b.x, b.y, 0.5, b.x, b.y, rad);
+            pg.addColorStop(0, 'rgba(255,245,195,' + a + ')');
+            pg.addColorStop(0.45, 'rgba(218,224,148,' + (a * 0.55) + ')');
+            pg.addColorStop(1, 'rgba(117,136,112,0)');
+            ectx.fillStyle = pg;
+            ectx.beginPath();
+            ectx.arc(b.x, b.y, rad, 0, Math.PI * 2);
+            ectx.fill();
+          }
+        }
+        requestAnimationFrame(tickEco);
+      }
+      tickEco();
+    })();
+
+    /* 4. ACCORDION */
+    function toggleAccordion(id) {
+      const el = document.getElementById(id);
+      const arrow = document.getElementById('arrow-' + id);
+      const isHidden = el.classList.contains('hidden');
+
+      ['care-1', 'care-2', 'care-3', 'care-4'].forEach(cid => {
+        const item = document.getElementById(cid);
+        const arr = document.getElementById('arrow-' + cid);
+        if (item) item.classList.add('hidden');
+        if (arr) arr.textContent = '▶';
+      });
+
+      if (isHidden) {
+        el.classList.remove('hidden');
+        arrow.textContent = '▼';
+      }
+    }
+
+    /* 4.5 REFURBISH STUDIO INTERACTION */
+    const REFURBISH_OPTIONS = {
+      packing: { symptom: '실리콘 패킹 노화 및 누수', solution: '패킹 1:1 정밀 교체', price: 3000 },
+      coating: { symptom: '외관 스크래치 및 코팅 벗겨짐', solution: '샌딩 연마 및 자연 톤 재도장', price: 8000 },
+      lid: { symptom: '입구/뚜껑 파손 및 분실', solution: '호환 리드 부품 리퍼브', price: 5000 },
+      steam: { symptom: '내부 물때 및 착색 심화', solution: '고온 스팀 & 구연산 전해 세척', price: 4000 }
+    };
+    const selectedRefurbIds = new Set();
+
+    function toggleRefurbishOption(id) {
+      if (!REFURBISH_OPTIONS[id]) return;
+      if (selectedRefurbIds.has(id)) {
+        selectedRefurbIds.delete(id);
+      } else {
+        selectedRefurbIds.add(id);
+      }
+      renderRefurbishReport();
+    }
+
+    function renderRefurbishReport() {
+      const checkIconSvg = '<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>';
+
+      Object.keys(REFURBISH_OPTIONS).forEach((id) => {
+        const card = document.getElementById('refurb-card-' + id);
+        const box = document.getElementById('refurb-box-' + id);
+        const chk = document.getElementById('refurb-chk-' + id);
+        const isChecked = selectedRefurbIds.has(id);
+
+        if (chk) chk.checked = isChecked;
+        if (card) {
+          if (isChecked) {
+            card.className = 'group flex items-center justify-between gap-4 p-5 rounded-2xl border cursor-pointer transition-all duration-200 bg-warmCream border-sageGreen ring-1 ring-sageGreen/40 shadow-sm';
+          } else {
+            card.className = 'group flex items-center justify-between gap-4 p-5 rounded-2xl border border-forestCharcoal/12 bg-white/85 hover:bg-white hover:border-sageGreen/45 cursor-pointer transition-all duration-200';
+          }
+        }
+        if (box) {
+          if (isChecked) {
+            box.className = 'mt-0.5 w-5 h-5 rounded-md border flex items-center justify-center flex-shrink-0 transition-colors bg-sageGreen border-sageGreen text-white';
+            box.innerHTML = checkIconSvg;
+          } else {
+            box.className = 'mt-0.5 w-5 h-5 rounded-md border border-forestCharcoal/30 bg-white group-hover:border-sageGreen flex items-center justify-center flex-shrink-0 transition-colors';
+            box.innerHTML = '';
+          }
+        }
+      });
+
+      const listEl = document.getElementById('refurbSelectedList');
+      const totalEl = document.getElementById('refurbTotalCost');
+      const submitBtn = document.getElementById('refurbSubmitBtn');
+
+      const items = Object.keys(REFURBISH_OPTIONS)
+        .filter((id) => selectedRefurbIds.has(id))
+        .map((id) => ({ id, ...REFURBISH_OPTIONS[id] }));
+
+      if (items.length === 0) {
+        listEl.innerHTML = '<div class="p-4 bg-white/60 rounded-2xl border border-dashed border-forestCharcoal/20 text-center space-y-1"><p class="text-sm font-medium text-forestCharcoal/65">수선 항목을 선택해 주세요</p><p class="text-[11px] text-forestCharcoal/50">좌측 진단 카드에서 필요한 케어를 체크하면 예상 비용이 자동 합산됩니다.</p></div>';
+        totalEl.className = 'text-sm font-medium text-forestCharcoal/50';
+        totalEl.textContent = '수선 항목을 선택해 주세요';
+        if (submitBtn) submitBtn.disabled = true;
+      } else {
+        const total = items.reduce((sum, item) => sum + item.price, 0);
+        listEl.innerHTML = '<ul class="p-4 bg-white/85 rounded-2xl border border-forestCharcoal/10 space-y-2 text-xs">' +
+          items.map((item) => '<li class="flex items-center justify-between gap-2 text-forestCharcoal/85"><span class="font-medium">· ' + item.solution + '</span><span class="font-serif font-semibold text-forestCharcoal tabular-nums shrink-0">' + item.price.toLocaleString() + '원</span></li>').join('') +
+          '</ul>';
+        totalEl.className = 'text-3xl font-serif font-bold text-forestCharcoal tabular-nums';
+        totalEl.textContent = total.toLocaleString() + '원';
+        if (submitBtn) submitBtn.disabled = false;
+      }
+    }
+
+    function openRefurbishModal() {
+      const items = Object.keys(REFURBISH_OPTIONS)
+        .filter((id) => selectedRefurbIds.has(id))
+        .map((id) => ({ id, ...REFURBISH_OPTIONS[id] }));
+      if (items.length === 0) return;
+
+      const total = items.reduce((sum, item) => sum + item.price, 0);
+
+      document.getElementById('refurbConfirmCount').textContent = '선택 ' + items.length + '건';
+      document.getElementById('refurbConfirmItems').innerHTML = items
+        .map((item) => '<div class="flex items-start justify-between gap-3"><div class="space-y-0.5"><div class="font-semibold text-forestCharcoal">· ' + item.solution + '</div><div class="text-[11px] text-forestCharcoal/55 pl-2">' + item.symptom + '</div></div><span class="font-serif font-semibold text-forestCharcoal tabular-nums shrink-0">' + item.price.toLocaleString() + '원</span></div>')
+        .join('');
+      document.getElementById('refurbConfirmPrice').textContent = total.toLocaleString() + '원';
+
+      const stepConfirm = document.getElementById('refurbStepConfirm');
+      const stepComplete = document.getElementById('refurbStepComplete');
+      if (stepConfirm) {
+        stepConfirm.classList.remove('hidden', 'opacity-0');
+        stepConfirm.classList.add('opacity-100');
+      }
+      if (stepComplete) {
+        stepComplete.classList.add('hidden', 'opacity-0');
+        stepComplete.classList.remove('opacity-100');
+      }
+
+      document.getElementById('refurbishModal').classList.remove('hidden');
+    }
+
+    function confirmRefurbishPayment() {
+      const items = Object.keys(REFURBISH_OPTIONS)
+        .filter((id) => selectedRefurbIds.has(id))
+        .map((id) => ({ id, ...REFURBISH_OPTIONS[id] }));
+      if (items.length === 0) return;
+
+      const total = items.reduce((sum, item) => sum + item.price, 0);
+      const randomRefurbNo = '#RF-2026-' + Math.floor(1000 + Math.random() * 9000);
+
+      document.getElementById('refurbModalNo').textContent = randomRefurbNo;
+      document.getElementById('refurbModalItems').innerHTML = items
+        .map((item) => '<div class="flex justify-between text-forestCharcoal"><span>· ' + item.solution + '</span><span class="font-serif font-semibold tabular-nums shrink-0 ml-2">' + item.price.toLocaleString() + '원</span></div>')
+        .join('');
+      document.getElementById('refurbModalPrice').textContent = total.toLocaleString() + '원';
+
+      const stepConfirm = document.getElementById('refurbStepConfirm');
+      const stepComplete = document.getElementById('refurbStepComplete');
+      if (stepConfirm) {
+        stepConfirm.classList.add('opacity-0');
+        setTimeout(() => {
+          stepConfirm.classList.add('hidden');
+          if (stepComplete) {
+            stepComplete.classList.remove('hidden');
+            requestAnimationFrame(() => stepComplete.classList.remove('opacity-0'));
+          }
+        }, 150);
+      } else if (stepComplete) {
+        stepComplete.classList.remove('hidden', 'opacity-0');
+      }
+    }
+
+    function closeRefurbishModal() {
+      const modal = document.getElementById('refurbishModal');
+      if (modal) modal.classList.add('hidden');
+    }
+
+    /* 5. 2-STEP ORDER CONFIRMATION & COMPLETION */
+    let orderQuantity = 1;
+    const UNIT_PRICE = 29000;
+
+    function adjustQty(delta) {
+      orderQuantity = Math.max(1, Math.min(10, orderQuantity + delta));
+      document.getElementById('orderQty').textContent = orderQuantity;
+      const total = orderQuantity * UNIT_PRICE;
+      document.getElementById('orderTotalPrice').textContent = total.toLocaleString();
+    }
+
+    // 1단계: 주문 확인 모달 열기
+    function openOrderConfirmModal() {
+      const confirmModal = document.getElementById('orderConfirmModal');
+      const selectedObj = PRODUCT_IMAGES[currentColorKey];
+      
+      const thumb = document.getElementById('confirmModalThumb');
+      if (thumb) thumb.src = selectedObj.src;
+      
+      const colName = document.getElementById('confirmModalColor');
+      if (colName) colName.textContent = selectedObj.name;
+      
+      const colDot = document.getElementById('confirmModalDot');
+      if (colDot) colDot.style.backgroundColor = selectedObj.hex;
+      
+      const qtyEl = document.getElementById('confirmModalQty');
+      if (qtyEl) qtyEl.textContent = orderQuantity + '개';
+      
+      const priceEl = document.getElementById('confirmModalPrice');
+      const total = orderQuantity * UNIT_PRICE;
+      if (priceEl) priceEl.textContent = total.toLocaleString() + '원';
+
+      const customBox = document.getElementById('confirmModalCustomBox');
+      const customText = document.getElementById('confirmModalCustomText');
+      if (customBox && customText) {
+        if (isEngravingAppliedToOrder()) {
+          customText.textContent = getCustomEngravingSummaryLine();
+          customBox.classList.remove('hidden');
+        } else {
+          customBox.classList.add('hidden');
+        }
+      }
+
+      confirmModal.classList.remove('hidden');
+    }
+
+    // 1단계: 취소하고 돌아가기
+    function closeOrderConfirmModal() {
+      const confirmModal = document.getElementById('orderConfirmModal');
+      if (confirmModal) confirmModal.classList.add('hidden');
+    }
+
+    // 1단계 -> 2단계: 확인 및 최종 주문 완료 호출
+    function confirmAndProceedToSuccess() {
+      closeOrderConfirmModal();
+
+      const successModal = document.getElementById('orderSuccessModal');
+      const randomOrderNo = '#SW-2026-' + Math.floor(1000 + Math.random() * 9000);
+      const selectedObj = PRODUCT_IMAGES[currentColorKey];
+
+      const noEl = document.getElementById('successModalOrderNo');
+      if (noEl) noEl.textContent = randomOrderNo;
+
+      const colEl = document.getElementById('successModalColor');
+      if (colEl) colEl.textContent = selectedObj.name;
+
+      const qtyEl = document.getElementById('successModalQty');
+      if (qtyEl) qtyEl.textContent = orderQuantity + '개';
+
+      const priceEl = document.getElementById('successModalPrice');
+      const total = orderQuantity * UNIT_PRICE;
+      if (priceEl) priceEl.textContent = total.toLocaleString() + '원';
+
+      const successCustomRow = document.getElementById('successModalCustomRow');
+      const successCustomText = document.getElementById('successModalCustomText');
+      if (successCustomRow && successCustomText) {
+        if (isEngravingAppliedToOrder()) {
+          successCustomText.textContent = getCustomEngravingSummaryLine();
+          successCustomRow.classList.remove('hidden');
+        } else {
+          successCustomRow.classList.add('hidden');
+        }
+      }
+
+      successModal.classList.remove('hidden');
+    }
+
+    // 2단계: 최종 주문 완료 모달 닫기
+    function closeOrderSuccessModal() {
+      const successModal = document.getElementById('orderSuccessModal');
+      if (successModal) successModal.classList.add('hidden');
+    }
+
+    // 모달 배경(Backdrop) 클릭 시 닫기
+    function closeModalOnBackdrop(e, modalId) {
+      if (e.target.id === modalId) {
+        document.getElementById(modalId).classList.add('hidden');
+      }
+    }
+
+    /* 4.8 HORIZONTAL REVIEWS CAROUSEL (ARROWS & DRAG-TO-SCROLL) */
+    const reviewsCarousel = document.getElementById('reviewsCarousel');
+    let isCarouselDown = false;
+    let carouselStartX = 0;
+    let carouselScrollLeft = 0;
+
+    function scrollReviewsCarousel(direction) {
+      if (!reviewsCarousel) return;
+      const step = window.innerWidth >= 640 ? 384 : 324;
+      reviewsCarousel.scrollBy({
+        left: direction === 'next' ? step : -step,
+        behavior: 'smooth'
+      });
+    }
+
+    if (reviewsCarousel) {
+      reviewsCarousel.addEventListener('mousedown', (e) => {
+        isCarouselDown = true;
+        reviewsCarousel.classList.remove('scroll-smooth', 'snap-x', 'snap-mandatory', 'cursor-grab');
+        reviewsCarousel.classList.add('cursor-grabbing');
+        carouselStartX = e.pageX - reviewsCarousel.offsetLeft;
+        carouselScrollLeft = reviewsCarousel.scrollLeft;
+      });
+
+      const stopCarouselDrag = () => {
+        if (!isCarouselDown) return;
+        isCarouselDown = false;
+        reviewsCarousel.classList.remove('cursor-grabbing');
+        reviewsCarousel.classList.add('scroll-smooth', 'snap-x', 'snap-mandatory', 'cursor-grab');
+      };
+
+      reviewsCarousel.addEventListener('mouseleave', stopCarouselDrag);
+      reviewsCarousel.addEventListener('mouseup', stopCarouselDrag);
+
+      reviewsCarousel.addEventListener('mousemove', (e) => {
+        if (!isCarouselDown) return;
+        e.preventDefault();
+        const x = e.pageX - reviewsCarousel.offsetLeft;
+        const walk = (x - carouselStartX) * 1.25;
+        reviewsCarousel.scrollLeft = carouselScrollLeft - walk;
+      });
+    }
+
+    // ESC 키 입력 시 활성화된 모달 닫기
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeOrderConfirmModal();
+        closeOrderSuccessModal();
+        closeRefurbishModal();
+      }
+    });
+
+    /* 6. CRAFT YOUR SLOWAVE BESPOKE LASER STUDIO */
+    const CRAFT_ECO_SYMBOLS = [
+      { id: 'leaf', name: '나뭇잎', paths: '<path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>' },
+      { id: 'wave', name: '물결', paths: '<path d="M2 10c2.5-3 5.5-3 8 0s5.5 3 8 0 4-2 4-2"/><path d="M2 16c2.5-3 5.5-3 8 0s5.5 3 8 0 4-2 4-2"/>' },
+      { id: 'sprout', name: '새싹', paths: '<path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8Z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2Z"/>' },
+      { id: 'sun', name: '태양', paths: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>' },
+      { id: 'moon', name: '초승달', paths: '<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>' },
+      { id: 'drop', name: '물방울', paths: '<path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7Z"/>' },
+      { id: 'recycle', name: '순환', paths: '<path d="M7 19H4.815a1.83 1.83 0 0 1-1.57-.881 1.785 1.785 0 0 1-.004-1.784L7.196 9.5"/><path d="M11 19h8.203a1.83 1.83 0 0 0 1.556-.89 1.784 1.784 0 0 0 0-1.775l-1.226-2.12"/><path d="m14 16-3 3 3 3"/><path d="M8.293 13.596 7.196 9.5 3.1 10.598"/><path d="m9.344 5.811 1.093-1.892A1.83 1.83 0 0 1 11.985 3a1.784 1.784 0 0 1 1.546.888l3.943 6.843"/><path d="m13.378 9.633 4.096 1.098 1.097-4.096"/>' },
+      { id: 'heart', name: '온기', paths: '<path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>' },
+      { id: 'star', name: '별빛', paths: '<path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/>' }
+    ];
+
+    const craftState = {
+      text: 'SLOWAVE HABITS',
+      font: 'serif',
+      scale: 1,
+      offsetY: 0,
+      symbols: ['leaf', 'wave'],
+      patina: 'none',
+      patinaOpen: false,
+      savedForOrder: false,
+      rotationDeg: 0,
+      targetRotationDeg: 0,
+      isDraggingVertical: false
+    };
+
+    function normalizeCraft180(deg) {
+      let a = ((deg % 360) + 360) % 360;
+      if (a > 180) a -= 360;
+      return a;
+    }
+
+    function rotateCraftBy(deltaDeg) {
+      craftState.targetRotationDeg += deltaDeg;
+    }
+
+    function setCraftAnglePreset(presetDeg) {
+      const currentNorm = normalizeCraft180(craftState.targetRotationDeg);
+      const diff = normalizeCraft180(presetDeg - currentNorm);
+      craftState.targetRotationDeg += diff;
+    }
+
+    function getCraftFontLabel() {
+      return craftState.font === 'serif' ? '명조/세리프' : craftState.font === 'sans' ? '고딕/산세리프' : '필기체';
+    }
+    function getCraftPatinaLabel() {
+      const map = { none: '적용 안 함', contour: '등고선 (Contour)', wave: '느린 파동 (Wave)', botanical: '스톤 결 (Grain)' };
+      return map[craftState.patina] || '적용 안 함';
+    }
+    function isEngravingAppliedToOrder() {
+      const hasAny = craftState.text.trim().length > 0 || craftState.symbols.length > 0 || craftState.patina !== 'none';
+      return craftState.savedForOrder && hasAny;
+    }
+    function getCustomEngravingSummaryLine() {
+      const symNames = craftState.symbols.map(id => {
+        const found = CRAFT_ECO_SYMBOLS.find(s => s.id === id);
+        return found ? found.name : '';
+      }).filter(Boolean);
+      let line = craftState.text.trim() ? '“' + craftState.text.trim() + '” (' + getCraftFontLabel() + ')' : '문구 없음';
+      if (symNames.length > 0) line += ' · 심볼: ' + symNames.join(', ');
+      if (craftState.patina !== 'none') line += ' · ' + getCraftPatinaLabel();
+      return line;
+    }
+
+    function getCylindricalProjection(localDeg) {
+      const worldDeg = normalizeCraft180(craftState.rotationDeg + localDeg);
+      const absDeg = Math.abs(worldDeg);
+      if (absDeg > 84) {
+        return { visible: false, worldDeg, opacity: 0, lightBoost: 0 };
+      }
+      const edgeFade = absDeg < 52 ? 1 : Math.max(0, Math.pow(Math.cos(((absDeg - 52) / 32) * (Math.PI / 2)), 0.85));
+      const lightBoost = Math.max(0, Math.cos(((worldDeg + 22) * Math.PI) / 180));
+      return { visible: true, worldDeg, opacity: edgeFade, lightBoost };
+    }
+
+    function escapeHtmlAttr(ch) {
+      return ch === '&' ? '&amp;' : ch === '<' ? '&lt;' : ch === '>' ? '&gt;' : ch;
+    }
+
+    function syncCraftAngleUI() {
+      const badge = document.getElementById('craftViewBadge');
+      const dispDeg = Math.round(((craftState.rotationDeg % 360) + 360) % 360);
+      const sideLabel = dispDeg <= 35 || dispDeg >= 325 ? '정면'
+        : dispDeg > 35 && dispDeg < 145 ? '우측면'
+        : dispDeg >= 145 && dispDeg <= 215 ? '후면'
+        : '좌측면';
+      if (badge) badge.textContent = sideLabel + ' · ' + dispDeg + '°';
+
+      [0, 90, 180].forEach(preset => {
+        const btn = document.getElementById('craftPreset-' + preset);
+        if (!btn) return;
+        const near = Math.abs(normalizeCraft180(dispDeg - preset)) <= 22;
+        btn.className = near
+          ? 'px-2 sm:px-2.5 py-1.5 rounded-lg text-[11px] font-semibold whitespace-nowrap shrink-0 transition-all cursor-pointer bg-sageGreen text-white shadow-2xs'
+          : 'px-2 sm:px-2.5 py-1.5 rounded-lg text-[11px] font-semibold whitespace-nowrap shrink-0 transition-all cursor-pointer text-forestCharcoal/70 hover:bg-white hover:text-forestCharcoal';
+      });
+    }
+
+    function renderCraftPreview() {
+      const stage = document.getElementById('craft3DStage');
+      const perspectiveEl = document.getElementById('craftPerspectiveStage');
+      const anchor = document.getElementById('craftEngravingAnchor3D');
+      const scaleReadout = document.getElementById('craftScaleReadout');
+      const offsetReadout = document.getElementById('craftOffsetReadout');
+      const scaleLabel = document.getElementById('craftScaleLabel');
+
+      if (scaleReadout) scaleReadout.textContent = Math.round(craftState.scale * 100) + '%';
+      if (scaleLabel) scaleLabel.textContent = Math.round(craftState.scale * 100) + '%';
+      if (offsetReadout) offsetReadout.textContent = (craftState.offsetY > 0 ? '+' : '') + craftState.offsetY + 'px';
+
+      syncCraftAngleUI();
+      if (!anchor) return;
+
+      const stageWidth = stage && stage.clientWidth > 0 ? stage.clientWidth : 360;
+      const stageScale = stageWidth / 360;
+      if (perspectiveEl) perspectiveEl.style.perspective = (680 * stageScale).toFixed(1) + 'px';
+
+      anchor.style.transform = 'translateY(' + (craftState.offsetY * stageScale).toFixed(2) + 'px)';
+      anchor.style.opacity = craftState.isDraggingVertical ? '1' : '0.95';
+
+      const isOat = currentColorKey === 'oat';
+      const CYL_RADIUS_BASE = 56;
+      const CYL_RADIUS = CYL_RADIUS_BASE * stageScale;
+      const mixBlend = isOat ? 'multiply' : 'screen';
+      const etchedTextColor = isOat ? 'rgba(66, 54, 41, 0.82)' : 'rgba(241, 232, 206, 0.94)';
+      const etchedTextShadow = isOat
+        ? '0 0.8px 0 rgba(255,255,255,0.75), 0 -0.6px 0.6px rgba(42,32,20,0.32)'
+        : '0 1px 1.4px rgba(18, 22, 16, 0.68), 0 -0.6px 0.6px rgba(255, 246, 218, 0.35)';
+      const etchedSvgFilter = isOat
+        ? 'drop-shadow(0 0.8px 0 rgba(255,255,255,0.7))'
+        : 'drop-shadow(0 1px 1.2px rgba(18, 22, 16, 0.58))';
+      const hasText = craftState.text.trim().length > 0;
+      const symbolCount = craftState.symbols.length;
+
+      const symbolY = (hasText ? -24 : 0) * stageScale;
+      const textY = (symbolCount > 0 ? 4 : 0) * stageScale;
+
+      let html = '';
+
+      // Guide ticks while dragging vertically
+      if (craftState.isDraggingVertical) {
+        [-36, -24, -12, 0, 12, 24, 36].forEach(deg => {
+          const cyl = getCylindricalProjection(deg);
+          if (!cyl.visible) return;
+          html += '<span style="position:absolute;left:0;top:0;width:' + (10 * stageScale).toFixed(2) + 'px;height:' + (44 * stageScale).toFixed(2) + 'px;border-top:1px dashed rgba(255,255,255,0.6);border-bottom:1px dashed rgba(255,255,255,0.6);pointer-events:none;opacity:' + (cyl.opacity * 0.75).toFixed(3) + ';transform:translateZ(-' + CYL_RADIUS.toFixed(2) + 'px) rotateY(' + cyl.worldDeg.toFixed(2) + 'deg) translateZ(' + (CYL_RADIUS + 1.5 * stageScale).toFixed(2) + 'px) translate(-50%,-50%);backface-visibility:hidden;"></span>';
+        });
+      }
+
+      // 1. Curved Eco Symbols
+      const symbolStepDeg = 18 * Math.max(0.7, craftState.scale);
+      craftState.symbols.forEach((symId, idx) => {
+        const item = CRAFT_ECO_SYMBOLS.find(s => s.id === symId);
+        if (!item) return;
+        const localDeg = (idx - (symbolCount - 1) / 2) * symbolStepDeg;
+        const cyl = getCylindricalProjection(localDeg);
+        if (!cyl.visible) return;
+        const op = (cyl.opacity * (0.86 + cyl.lightBoost * 0.14)).toFixed(3);
+        html += '<span style="position:absolute;left:0;top:0;display:inline-flex;align-items:center;justify-content:center;color:' + etchedTextColor + ';filter:' + etchedSvgFilter + ';mix-blend-mode:' + mixBlend + ';opacity:' + op + ';transform:translateZ(-' + CYL_RADIUS.toFixed(2) + 'px) rotateY(' + cyl.worldDeg.toFixed(2) + 'deg) translateZ(' + CYL_RADIUS.toFixed(2) + 'px) translateY(' + symbolY.toFixed(2) + 'px) scale(' + (craftState.scale * stageScale).toFixed(4) + ') translate(-50%,-50%);backface-visibility:hidden;">' +
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px;">' + item.paths + '</svg></span>';
+      });
+
+      // 2. Curved Per-Character Text (dynamic measureText + Hangul spacing + proportional Scale)
+      if (hasText) {
+        const chars = Array.from(craftState.text);
+        const charCount = chars.length;
+        const fontFamily = craftState.font === 'serif'
+          ? "'Noto Serif KR', Georgia, serif"
+          : craftState.font === 'sans'
+          ? "'Noto Sans KR', sans-serif"
+          : "'Caveat', 'Nanum Pen Script', cursive";
+        const baseFontSizePx = (craftState.font === 'cursive' ? 15 : charCount > 14 ? 10.5 : 12) * craftState.scale;
+        const fontSizePx = baseFontSizePx * stageScale;
+        const fontWeight = craftState.font === 'serif' ? '600' : '500';
+
+        if (!window.__craftMeasureCtx) {
+          const mc = document.createElement('canvas');
+          window.__craftMeasureCtx = mc.getContext('2d');
+        }
+        const mCtx = window.__craftMeasureCtx;
+        if (mCtx) mCtx.font = fontWeight + ' ' + baseFontSizePx + 'px ' + fontFamily;
+
+        const hangulRe = /[ㄱ-ㅎㅏ-ㅣ가-힣\u1100-\u11FF\uAC00-\uD7AF]/;
+        const fullwidthRe = /[\u3000-\u303F\u3040-\u30FF\u4E00-\u9FFF\uFF01-\uFF60]/;
+        const degWidths = chars.map(ch => {
+          const measured = mCtx ? mCtx.measureText(ch).width : 0;
+          let advancePx;
+          if (ch === ' ') {
+            advancePx = Math.max(measured, baseFontSizePx * 0.34) * 1.08;
+          } else if (hangulRe.test(ch) || fullwidthRe.test(ch)) {
+            const baseWidth = measured > 0 ? measured : baseFontSizePx * 0.92;
+            advancePx = baseWidth * 1.07;
+          } else {
+            const baseWidth = measured > 0 ? measured : baseFontSizePx * 0.55;
+            advancePx = baseWidth * 1.07;
+          }
+          return (advancePx / CYL_RADIUS_BASE) * (180 / Math.PI);
+        });
+
+        const totalDeg = degWidths.reduce((s, d) => s + d, 0);
+        let cursorDeg = -totalDeg / 2;
+
+        chars.forEach((ch, idx) => {
+          const degW = degWidths[idx];
+          const localDeg = cursorDeg + degW / 2;
+          cursorDeg += degW;
+          const cyl = getCylindricalProjection(localDeg);
+          if (!cyl.visible) return;
+          const op = (cyl.opacity * (0.85 + cyl.lightBoost * 0.15)).toFixed(3);
+          html += '<span style="position:absolute;left:0;top:0;line-height:1;white-space:pre;font-family:' + fontFamily + ';font-size:' + fontSizePx.toFixed(2) + 'px;font-weight:' + fontWeight + ';color:' + etchedTextColor + ';text-shadow:' + etchedTextShadow + ';mix-blend-mode:' + mixBlend + ';opacity:' + op + ';transform:translateZ(-' + CYL_RADIUS.toFixed(2) + 'px) rotateY(' + cyl.worldDeg.toFixed(2) + 'deg) translateZ(' + CYL_RADIUS.toFixed(2) + 'px) translateY(' + textY.toFixed(2) + 'px) translate(-50%,-50%);backface-visibility:hidden;">' + escapeHtmlAttr(ch) + '</span>';
+        });
+      }
+
+      // Empty State Prompt
+      if (!hasText && symbolCount === 0) {
+        const cyl = getCylindricalProjection(0);
+        if (cyl.visible) {
+          html += '<span style="position:absolute;left:0;top:0;font-size:' + (10 * stageScale).toFixed(2) + 'px;letter-spacing:0.06em;white-space:nowrap;color:' + etchedTextColor + ';opacity:' + (cyl.opacity * 0.6).toFixed(3) + ';transform:translateZ(-' + CYL_RADIUS.toFixed(2) + 'px) rotateY(' + cyl.worldDeg.toFixed(2) + 'deg) translateZ(' + CYL_RADIUS.toFixed(2) + 'px) translate(-50%,-50%);backface-visibility:hidden;">각인 요소를 선택하세요</span>';
+        }
+      }
+
+      anchor.innerHTML = html;
+    }
+
+    function initCraft3DCylinderCanvas() {
+      const canvas = document.getElementById('craftTumblerCanvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return;
+
+      const W = 360;
+      const H = 480;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = W * dpr;
+      canvas.height = H * dpr;
+
+      const grainCanvas = document.createElement('canvas');
+      grainCanvas.width = 64;
+      grainCanvas.height = 64;
+      const gCtx = grainCanvas.getContext('2d');
+      if (gCtx) {
+        const imgData = gCtx.createImageData(64, 64);
+        for (let i = 0; i < imgData.data.length; i += 4) {
+          const v = 128 + Math.floor((Math.random() - 0.5) * 42);
+          imgData.data[i] = v;
+          imgData.data[i + 1] = v;
+          imgData.data[i + 2] = v;
+          imgData.data[i + 3] = 16;
+        }
+        gCtx.putImageData(imgData, 0, 0);
+      }
+      const grainPattern = ctx.createPattern(grainCanvas, 'repeat');
+
+      const PALETTES = {
+        sage: { dark: '#465441', mid: '#5E6D58', light: '#768670', lidDark: '#4D5B47', lidLight: '#6A7963', patina: 'rgba(242, 234, 214, 0.36)' },
+        oat: { dark: '#C9C0AF', mid: '#E3DDD0', light: '#F3EFE6', lidDark: '#CFC7B6', lidLight: '#EAE4D8', patina: 'rgba(72, 60, 46, 0.24)' },
+        earth: { dark: '#5C4837', mid: '#7A624E', light: '#937862', lidDark: '#634E3C', lidLight: '#856B56', patina: 'rgba(242, 232, 212, 0.34)' }
+      };
+
+      let lastSynced = -999;
+
+      function drawCylinderFrame() {
+        const diff = craftState.targetRotationDeg - craftState.rotationDeg;
+        if (Math.abs(diff) > 0.04) {
+          craftState.rotationDeg += diff * 0.14;
+        } else {
+          craftState.rotationDeg = craftState.targetRotationDeg;
+        }
+
+        const rotDeg = craftState.rotationDeg;
+        if (Math.abs(rotDeg - lastSynced) > 0.12) {
+          lastSynced = rotDeg;
+          renderCraftPreview();
+        }
+
+        const pal = PALETTES[currentColorKey] || PALETTES.sage;
+        const rotRad = (rotDeg * Math.PI) / 180;
+
+        ctx.save();
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.clearRect(0, 0, W, H);
+
+        // 1. Sunlit Studio Backdrop
+        const wallGrad = ctx.createLinearGradient(0, 0, W, H);
+        wallGrad.addColorStop(0, '#F1E8D9');
+        wallGrad.addColorStop(0.55, '#E9DEC9');
+        wallGrad.addColorStop(1, '#DFD0B8');
+        ctx.fillStyle = wallGrad;
+        ctx.fillRect(0, 0, W, H);
+
+        ctx.save();
+        const beamGrad = ctx.createLinearGradient(0, 20, W * 0.9, H * 0.78);
+        beamGrad.addColorStop(0, 'rgba(255, 250, 238, 0.42)');
+        beamGrad.addColorStop(0.5, 'rgba(255, 248, 232, 0.16)');
+        beamGrad.addColorStop(1, 'rgba(255, 248, 232, 0)');
+        ctx.fillStyle = beamGrad;
+        ctx.beginPath();
+        ctx.moveTo(0, 0);
+        ctx.lineTo(W * 0.68, 0);
+        ctx.lineTo(W, H * 0.56);
+        ctx.lineTo(W, H * 0.85);
+        ctx.lineTo(0, H * 0.35);
+        ctx.closePath();
+        ctx.fill();
+
+        ctx.fillStyle = 'rgba(130, 118, 98, 0.08)';
+        for (let i = 0; i < 4; i++) {
+          ctx.save();
+          ctx.translate(32 + i * 26, 75 + i * 38);
+          ctx.rotate(-0.45 + i * 0.14);
+          ctx.beginPath();
+          ctx.ellipse(0, 0, 38 - i * 4, 14, 0, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.restore();
+        }
+        ctx.restore();
+
+        const tableGrad = ctx.createLinearGradient(0, 368, 0, H);
+        tableGrad.addColorStop(0, '#E2D4BE');
+        tableGrad.addColorStop(1, '#D5C3A8');
+        ctx.fillStyle = tableGrad;
+        ctx.fillRect(0, 368, W, H - 368);
+
+        // 2. Oak Wood Coaster
+        const cx = W / 2;
+        const coasterY = 406;
+        const coasterRx = 122;
+        const coasterRy = 23;
+        const coasterDepth = 16;
+
+        ctx.save();
+        const shadowGrad = ctx.createRadialGradient(cx + 8, coasterY + 18, 20, cx + 8, coasterY + 18, 140);
+        shadowGrad.addColorStop(0, 'rgba(55, 45, 32, 0.28)');
+        shadowGrad.addColorStop(0.7, 'rgba(55, 45, 32, 0.1)');
+        shadowGrad.addColorStop(1, 'rgba(55, 45, 32, 0)');
+        ctx.fillStyle = shadowGrad;
+        ctx.beginPath();
+        ctx.ellipse(cx + 8, coasterY + 18, 134, 28, 0, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+
+        const woodSideGrad = ctx.createLinearGradient(cx - coasterRx, 0, cx + coasterRx, 0);
+        woodSideGrad.addColorStop(0, '#AE8456');
+        woodSideGrad.addColorStop(0.35, '#CE9F6E');
+        woodSideGrad.addColorStop(0.75, '#B88959');
+        woodSideGrad.addColorStop(1, '#946C42');
+        ctx.fillStyle = woodSideGrad;
+        ctx.beginPath();
+        ctx.ellipse(cx, coasterY, coasterRx, coasterRy, 0, 0, Math.PI);
+        ctx.lineTo(cx - coasterRx, coasterY + coasterDepth);
+        ctx.ellipse(cx, coasterY + coasterDepth, coasterRx, coasterRy, 0, Math.PI, 0, true);
+        ctx.closePath();
+        ctx.fill();
+
+        const woodTopGrad = ctx.createLinearGradient(cx - coasterRx, coasterY - 12, cx + coasterRx, coasterY + 18);
+        woodTopGrad.addColorStop(0, '#E6C296');
+        woodTopGrad.addColorStop(0.45, '#DAB180');
+        woodTopGrad.addColorStop(1, '#C59A68');
+        ctx.fillStyle = woodTopGrad;
+        ctx.beginPath();
+        ctx.ellipse(cx, coasterY, coasterRx, coasterRy, 0, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.save();
+        const bottleShadow = ctx.createRadialGradient(cx + 12, 403, 12, cx + 14, 403, 74);
+        bottleShadow.addColorStop(0, 'rgba(42, 34, 24, 0.42)');
+        bottleShadow.addColorStop(0.65, 'rgba(42, 34, 24, 0.16)');
+        bottleShadow.addColorStop(1, 'rgba(42, 34, 24, 0)');
+        ctx.fillStyle = bottleShadow;
+        ctx.beginPath();
+        ctx.ellipse(cx + 14, 403, 72, 13, 0, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+
+        // 3. Tapered Cylindrical Body
+        const topY = 183;
+        const botY = 398;
+        const rTop = 62;
+        const rBot = 48;
+
+        ctx.save();
+        ctx.beginPath();
+        ctx.moveTo(cx - rTop, topY);
+        ctx.lineTo(cx - rBot, botY - 8);
+        ctx.quadraticCurveTo(cx - rBot, botY + 3, cx - rBot + 10, botY + 6);
+        ctx.quadraticCurveTo(cx, botY + 12, cx + rBot - 10, botY + 6);
+        ctx.quadraticCurveTo(cx + rBot, botY + 3, cx + rBot, botY - 8);
+        ctx.lineTo(cx + rTop, topY);
+        ctx.closePath();
+        ctx.clip();
+
+        const bodyGrad = ctx.createLinearGradient(cx - rTop, 0, cx + rTop, 0);
+        bodyGrad.addColorStop(0, pal.dark);
+        bodyGrad.addColorStop(0.24, pal.light);
+        bodyGrad.addColorStop(0.55, pal.mid);
+        bodyGrad.addColorStop(0.84, pal.dark);
+        bodyGrad.addColorStop(1, pal.mid);
+        ctx.fillStyle = bodyGrad;
+        ctx.fillRect(cx - rTop - 4, topY - 4, (rTop + 4) * 2, botY - topY + 24);
+
+        if (grainPattern) {
+          ctx.fillStyle = grainPattern;
+          ctx.fillRect(cx - rTop, topY, rTop * 2, botY - topY + 16);
+        }
+
+        const botShade = ctx.createLinearGradient(0, botY - 24, 0, botY + 14);
+        botShade.addColorStop(0, 'rgba(0,0,0,0)');
+        botShade.addColorStop(1, 'rgba(20,18,14,0.22)');
+        ctx.fillStyle = botShade;
+        ctx.fillRect(cx - rTop, botY - 24, rTop * 2, 42);
+
+        // 3a. Cylindrical Generative Patina
+        if (craftState.patina !== 'none') {
+          ctx.save();
+          ctx.strokeStyle = pal.patina;
+          ctx.lineWidth = 1.05;
+          if (craftState.patina === 'wave') {
+            for (let row = 0; row < 9; row++) {
+              const baseY = topY + 22 + row * 22;
+              ctx.beginPath();
+              for (let s = -1; s <= 1; s += 0.05) {
+                const theta = Math.asin(s);
+                const px = cx + s * (rBot + ((botY - baseY) / (botY - topY)) * (rTop - rBot));
+                const py = baseY + Math.sin(theta * 3 + rotRad * 2 + row * 0.7) * 6.5;
+                if (s === -1) ctx.moveTo(px, py);
+                else ctx.lineTo(px, py);
+              }
+              ctx.stroke();
+            }
+          } else if (craftState.patina === 'contour') {
+            for (let ring = 1; ring <= 6; ring++) {
+              const ry = ring * 17;
+              const rx = ring * 9.5;
+              ctx.beginPath();
+              for (let a = 0; a <= Math.PI * 2 + 0.1; a += 0.12) {
+                const worldA = Math.sin(a) * (rx / 60) - rotRad;
+                if (Math.cos(worldA) <= 0) continue;
+                const px = cx + Math.sin(worldA) * 56;
+                const py = (topY + botY) * 0.5 + Math.cos(a) * ry;
+                if (a === 0) ctx.moveTo(px, py);
+                else ctx.lineTo(px, py);
+              }
+              ctx.stroke();
+            }
+          } else if (craftState.patina === 'botanical') {
+            for (let lon = 0; lon < 12; lon++) {
+              const ang = (lon / 12) * Math.PI * 2 + rotRad;
+              if (Math.cos(ang) <= 0.05) continue;
+              const sinA = Math.sin(ang);
+              ctx.beginPath();
+              ctx.setLineDash([2.5, 4.5]);
+              ctx.moveTo(cx + sinA * (rTop - 2), topY + 8);
+              ctx.lineTo(cx + sinA * (rBot - 2), botY - 8);
+              ctx.stroke();
+            }
+            ctx.setLineDash([]);
+          }
+          ctx.restore();
+        }
+
+        // 3b. Front Arch Grip Panel (0°)
+        const frontDeltaDeg = normalizeCraft180(rotDeg);
+        const frontDeltaRad = (frontDeltaDeg * Math.PI) / 180;
+        const frontCos = Math.cos(frontDeltaRad);
+        if (frontCos > 0.12) {
+          ctx.save();
+          const panelTopY = topY + 26;
+          const panelBotY = botY - 28;
+          const leftAng = frontDeltaRad - 0.34;
+          const rightAng = frontDeltaRad + 0.34;
+          const lerpR = (y) => rBot + ((botY - y) / (botY - topY)) * (rTop - rBot);
+          const lxTop = cx + Math.sin(leftAng) * lerpR(panelTopY);
+          const rxTop = cx + Math.sin(rightAng) * lerpR(panelTopY);
+          const lxBot = cx + Math.sin(leftAng) * lerpR(panelBotY);
+          const rxBot = cx + Math.sin(rightAng) * lerpR(panelBotY);
+          const midXTop = cx + Math.sin(frontDeltaRad) * lerpR(panelTopY);
+
+          ctx.globalAlpha = Math.min(1, (frontCos - 0.12) * 1.45);
+          ctx.beginPath();
+          ctx.moveTo(lxBot, panelBotY);
+          ctx.lineTo(lxTop, panelTopY + 14);
+          ctx.quadraticCurveTo(midXTop, panelTopY - 4, rxTop, panelTopY + 14);
+          ctx.lineTo(rxBot, panelBotY);
+          ctx.quadraticCurveTo(cx + Math.sin(frontDeltaRad) * lerpR(panelBotY), panelBotY + 9, lxBot, panelBotY);
+          ctx.closePath();
+
+          const panelShade = ctx.createLinearGradient(lxTop, 0, rxTop, 0);
+          panelShade.addColorStop(0, 'rgba(0,0,0,0.14)');
+          panelShade.addColorStop(0.18, 'rgba(0,0,0,0.03)');
+          panelShade.addColorStop(0.82, 'rgba(255,255,255,0.06)');
+          panelShade.addColorStop(1, 'rgba(255,255,255,0.18)');
+          ctx.fillStyle = panelShade;
+          ctx.fill();
+          ctx.lineWidth = 1.1;
+          ctx.strokeStyle = currentColorKey === 'oat' ? 'rgba(95,84,68,0.22)' : 'rgba(20,26,18,0.26)';
+          ctx.stroke();
+          ctx.restore();
+        }
+
+        // 3c. Rear Brand Stamp (180°)
+        const backDeltaDeg = normalizeCraft180(rotDeg + 180);
+        const backDeltaRad = (backDeltaDeg * Math.PI) / 180;
+        const backCos = Math.cos(backDeltaRad);
+        if (backCos > 0.28) {
+          ctx.save();
+          ctx.translate(cx + Math.sin(backDeltaRad) * 50, 368);
+          ctx.scale(backCos, 1);
+          ctx.globalAlpha = Math.min(0.6, (backCos - 0.28) * 0.9);
+          ctx.fillStyle = currentColorKey === 'oat' ? 'rgba(85,74,58,0.65)' : 'rgba(240,234,218,0.72)';
+          ctx.font = '600 8.5px "Noto Serif KR", Georgia, serif';
+          ctx.textAlign = 'center';
+          ctx.fillText('S L O W A V E', 0, 0);
+          ctx.font = '400 6.5px "Noto Sans KR", sans-serif';
+          ctx.fillText('500mL · STS 304', 0, 10);
+          ctx.restore();
+        }
+
+        ctx.restore(); // end body clip
+
+        // 4. Brushed Stainless Rim
+        ctx.save();
+        const rimGrad = ctx.createLinearGradient(cx - rTop, 0, cx + rTop, 0);
+        rimGrad.addColorStop(0, '#9DA19F');
+        rimGrad.addColorStop(0.22, '#EFF1EE');
+        rimGrad.addColorStop(0.45, '#BFC4C0');
+        rimGrad.addColorStop(0.78, '#8E9390');
+        rimGrad.addColorStop(1, '#CFD3CF');
+        ctx.fillStyle = rimGrad;
+        ctx.beginPath();
+        ctx.moveTo(cx - rTop, topY + 1);
+        ctx.lineTo(cx - rTop - 0.5, topY - 12);
+        ctx.quadraticCurveTo(cx, topY - 15, cx + rTop + 0.5, topY - 12);
+        ctx.lineTo(cx + rTop, topY + 1);
+        ctx.quadraticCurveTo(cx, topY + 4, cx - rTop, topY + 1);
+        ctx.closePath();
+        ctx.fill();
+        ctx.restore();
+
+        // 5. Rotating One-Touch Flip-Cap Lid
+        ctx.save();
+        const lidBaseY = topY - 12;
+        const lidTopY = lidBaseY - 22;
+        const lidRBot = rTop - 2;
+        const lidRTop = rTop - 7;
+
+        const lidGrad = ctx.createLinearGradient(cx - lidRBot, 0, cx + lidRBot, 0);
+        lidGrad.addColorStop(0, pal.lidDark);
+        lidGrad.addColorStop(0.3, pal.lidLight);
+        lidGrad.addColorStop(0.72, pal.mid);
+        lidGrad.addColorStop(1, pal.lidDark);
+        ctx.fillStyle = lidGrad;
+        ctx.beginPath();
+        ctx.moveTo(cx - lidRBot, lidBaseY);
+        ctx.lineTo(cx - lidRTop, lidTopY + 5);
+        ctx.quadraticCurveTo(cx, lidTopY - 4, cx + lidRTop, lidTopY + 5);
+        ctx.lineTo(cx + lidRBot, lidBaseY);
+        ctx.quadraticCurveTo(cx, lidBaseY + 3, cx - lidRBot, lidBaseY);
+        ctx.closePath();
+        ctx.fill();
+
+        ctx.fillStyle = pal.lidLight;
+        ctx.beginPath();
+        ctx.ellipse(cx, lidTopY + 4, lidRTop, 7.5, 0, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.strokeStyle = 'rgba(0,0,0,0.08)';
+        ctx.lineWidth = 0.8;
+        ctx.stroke();
+
+        const spoutAng = frontDeltaRad + 0.32;
+        const spoutX = cx + Math.sin(spoutAng) * (lidRTop * 0.62);
+        const spoutY = lidTopY + 4 + Math.cos(spoutAng) * 5.2;
+        const spoutW = Math.max(10, 26 * (0.45 + 0.55 * Math.abs(Math.cos(spoutAng))));
+        const spoutH = 12;
+
+        ctx.fillStyle = Math.cos(spoutAng) >= 0 ? pal.lidLight : pal.lidDark;
+        ctx.beginPath();
+        if (ctx.roundRect) {
+          ctx.roundRect(spoutX - spoutW / 2, spoutY - spoutH, spoutW, spoutH, [4, 4, 2, 2]);
+        } else {
+          ctx.rect(spoutX - spoutW / 2, spoutY - spoutH, spoutW, spoutH);
+        }
+        ctx.fill();
+        ctx.strokeStyle = currentColorKey === 'oat' ? 'rgba(95,84,68,0.22)' : 'rgba(255,255,255,0.16)';
+        ctx.lineWidth = 0.8;
+        ctx.stroke();
+        ctx.restore();
+
+        ctx.restore();
+        requestAnimationFrame(drawCylinderFrame);
+      }
+
+      requestAnimationFrame(drawCylinderFrame);
+    }
+
+    function renderCraftSymbolButtons() {
+      const grid = document.getElementById('craftSymbolGrid');
+      const counter = document.getElementById('craftSymbolCounter');
+      if (counter) counter.textContent = craftState.symbols.length + ' / 3 선택됨';
+      if (!grid) return;
+
+      grid.innerHTML = CRAFT_ECO_SYMBOLS.map(sym => {
+        const active = craftState.symbols.includes(sym.id);
+        const cls = active
+          ? 'p-2.5 rounded-xl border border-sageGreen bg-sageGreen/12 text-sageDark ring-1 ring-sageGreen/30 font-semibold flex flex-col items-center justify-center gap-1 transition-all cursor-pointer'
+          : 'p-2.5 rounded-xl border border-forestCharcoal/12 bg-warmCream/40 hover:bg-warmCream text-forestCharcoal/75 flex flex-col items-center justify-center gap-1 transition-all cursor-pointer';
+        return '<button type="button" onclick="toggleCraftSymbol(\'' + sym.id + '\')" class="' + cls + '">' +
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4">' + sym.paths + '</svg>' +
+          '<span class="text-[11px]">' + sym.name + '</span></button>';
+      }).join('');
+    }
+
+    function toggleCraftSymbol(id) {
+      const limitMsg = document.getElementById('craftSymbolLimitMsg');
+      if (limitMsg) limitMsg.classList.add('hidden');
+      const idx = craftState.symbols.indexOf(id);
+      if (idx >= 0) {
+        craftState.symbols.splice(idx, 1);
+      } else if (craftState.symbols.length >= 3) {
+        if (limitMsg) limitMsg.classList.remove('hidden');
+        return;
+      } else {
+        craftState.symbols.push(id);
+      }
+      renderCraftSymbolButtons();
+      renderCraftPreview();
+    }
+
+    function setCraftFont(font) {
+      craftState.font = font;
+      ['serif', 'sans', 'cursive'].forEach(f => {
+        const btn = document.getElementById('craftFont-' + f);
+        if (!btn) return;
+        const active = f === font;
+        btn.className = active
+          ? 'py-2.5 px-2 rounded-xl border border-sageGreen bg-sageGreen/12 text-forestCharcoal font-bold shadow-2xs text-xs transition-all cursor-pointer ' + (f === 'serif' ? 'font-serif' : f === 'sans' ? 'font-sans' : '')
+          : 'py-2.5 px-2 rounded-xl border border-forestCharcoal/15 bg-white hover:bg-warmCream/60 text-forestCharcoal/75 font-medium text-xs transition-all cursor-pointer ' + (f === 'serif' ? 'font-serif' : f === 'sans' ? 'font-sans' : '');
+      });
+      renderCraftPreview();
+    }
+
+    function toggleCraftPatinaPanel() {
+      craftState.patinaOpen = !craftState.patinaOpen;
+      const panel = document.getElementById('craftPatinaOptions');
+      const arrow = document.getElementById('craftPatinaArrow');
+      if (panel) panel.classList.toggle('hidden', !craftState.patinaOpen);
+      if (arrow) arrow.textContent = craftState.patinaOpen ? '▲' : '▼';
+    }
+
+    function setCraftPatina(pattern) {
+      craftState.patina = pattern;
+      const label = document.getElementById('craftPatinaLabel');
+      if (label) label.textContent = '현재 선택: ' + getCraftPatinaLabel();
+      ['none', 'contour', 'wave', 'botanical'].forEach(p => {
+        const btn = document.getElementById('patina-' + p);
+        if (!btn) return;
+        btn.className = p === pattern
+          ? 'p-3 rounded-xl border border-sageGreen bg-sageGreen/10 shadow-2xs text-left transition-all cursor-pointer'
+          : 'p-3 rounded-xl border border-forestCharcoal/12 bg-warmCream/40 hover:bg-warmCream text-left transition-all cursor-pointer';
+      });
+      renderCraftPreview();
+    }
+
+    function updateOrderCustomSummaryUI() {
+      const banner = document.getElementById('orderCustomSummaryBanner');
+      const details = document.getElementById('orderCustomSummaryDetails');
+      if (!banner || !details) return;
+      if (!isEngravingAppliedToOrder()) {
+        banner.classList.add('hidden');
+        return;
+      }
+      const symNames = craftState.symbols.map(id => {
+        const f = CRAFT_ECO_SYMBOLS.find(s => s.id === id);
+        return f ? f.name : '';
+      }).filter(Boolean);
+      let html = '<span>문구: <strong class="text-forestCharcoal">' + (craftState.text.trim() || '없음') + '</strong> (' + getCraftFontLabel() + ')</span>' +
+        '<span>심볼: <strong class="text-forestCharcoal">' + (symNames.length > 0 ? symNames.join(', ') : '없음') + '</strong></span>';
+      if (craftState.patina !== 'none') {
+        html += '<span>패턴: <strong class="text-forestCharcoal">' + getCraftPatinaLabel() + '</strong></span>';
+      }
+      details.innerHTML = html;
+      banner.classList.remove('hidden');
+    }
+
+    function saveCraftToOrder() {
+      craftState.savedForOrder = true;
+      updateOrderCustomSummaryUI();
+      const toast = document.getElementById('craftSavedToast');
+      if (toast) {
+        toast.classList.remove('hidden');
+        setTimeout(() => toast.classList.add('hidden'), 3000);
+      }
+      const shopEl = document.getElementById('shop');
+      if (shopEl) shopEl.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function clearSavedCraftForOrder() {
+      craftState.savedForOrder = false;
+      updateOrderCustomSummaryUI();
+    }
+
+    function resetCraftStudio() {
+      craftState.text = 'SLOWAVE HABITS';
+      craftState.font = 'serif';
+      craftState.scale = 1;
+      craftState.offsetY = 0;
+      craftState.symbols = ['leaf', 'wave'];
+      craftState.patina = 'none';
+      craftState.savedForOrder = false;
+      craftState.targetRotationDeg = 0;
+
+      const textInput = document.getElementById('craftTextInput');
+      const textCounter = document.getElementById('craftTextCounter');
+      const scaleSlider = document.getElementById('craftScaleSlider');
+      if (textInput) textInput.value = 'SLOWAVE HABITS';
+      if (textCounter) textCounter.textContent = '14 / 20자';
+      if (scaleSlider) scaleSlider.value = '1';
+
+      setCraftFont('serif');
+      setCraftPatina('none');
+      renderCraftSymbolButtons();
+      renderCraftPreview();
+      updateOrderCustomSummaryUI();
+    }
+
+    (function initCraftStudio() {
+      const textInput = document.getElementById('craftTextInput');
+      const textCounter = document.getElementById('craftTextCounter');
+      const scaleSlider = document.getElementById('craftScaleSlider');
+      const stage = document.getElementById('craft3DStage');
+
+      if (textInput) {
+        textInput.addEventListener('input', (e) => {
+          craftState.text = e.target.value;
+          if (textCounter) textCounter.textContent = craftState.text.length + ' / 20자';
+          renderCraftPreview();
+        });
+      }
+      if (scaleSlider) {
+        scaleSlider.addEventListener('input', (e) => {
+          craftState.scale = parseFloat(e.target.value);
+          renderCraftPreview();
+        });
+      }
+      if (stage) {
+        const drag = { active: false, mode: 'undecided', startX: 0, startY: 0, startRot: 0, startOffsetY: 0 };
+
+        stage.addEventListener('pointerdown', (e) => {
+          if (e.target.closest('button')) return;
+          e.preventDefault();
+          stage.setPointerCapture(e.pointerId);
+          const rect = stage.getBoundingClientRect();
+          const relY = (e.clientY - rect.top) / rect.height;
+          drag.active = true;
+          drag.mode = (relY >= 0.36 && relY <= 0.84) ? 'undecided' : 'rotate';
+          drag.startX = e.clientX;
+          drag.startY = e.clientY;
+          drag.startRot = craftState.targetRotationDeg;
+          drag.startOffsetY = craftState.offsetY;
+          stage.classList.remove('cursor-grab');
+          stage.classList.add('cursor-grabbing');
+        });
+
+        stage.addEventListener('pointermove', (e) => {
+          if (!drag.active) return;
+          const dx = e.clientX - drag.startX;
+          const dy = e.clientY - drag.startY;
+          if (drag.mode === 'undecided') {
+            if (Math.abs(dx) > 5 || Math.abs(dy) > 5) {
+              if (Math.abs(dy) > Math.abs(dx) * 1.25) {
+                drag.mode = 'vertical';
+                craftState.isDraggingVertical = true;
+              } else {
+                drag.mode = 'rotate';
+              }
+            } else {
+              return;
+            }
+          }
+          if (drag.mode === 'rotate') {
+            craftState.targetRotationDeg = drag.startRot + dx * 0.9;
+          } else if (drag.mode === 'vertical') {
+            const stageScale = stage.clientWidth > 0 ? stage.clientWidth / 360 : 1;
+            craftState.offsetY = Math.max(-44, Math.min(44, Math.round(drag.startOffsetY + dy / stageScale)));
+            renderCraftPreview();
+          }
+        });
+
+        const stopStageDrag = (e) => {
+          if (!drag.active) return;
+          drag.active = false;
+          drag.mode = 'undecided';
+          craftState.isDraggingVertical = false;
+          stage.classList.remove('cursor-grabbing');
+          stage.classList.add('cursor-grab');
+          try { stage.releasePointerCapture(e.pointerId); } catch (_) {}
+          renderCraftPreview();
+        };
+        stage.addEventListener('pointerup', stopStageDrag);
+        stage.addEventListener('pointercancel', stopStageDrag);
+
+        if (typeof ResizeObserver !== 'undefined') {
+          new ResizeObserver(renderCraftPreview).observe(stage);
+        }
+        window.addEventListener('resize', renderCraftPreview);
+      }
+
+      renderCraftSymbolButtons();
+      renderCraftPreview();
+      initCraft3DCylinderCanvas();
+    })();
+  </script>
+</body>
+</html>
