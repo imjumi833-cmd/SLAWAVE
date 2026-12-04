@@ -243,6 +243,65 @@ function computeCylindricalCharLayout(
   });
 }
 
+type LeafVariant = 'olive' | 'teardrop' | 'sprig';
+
+function MinimalLeafSvg({
+  variant = 'olive',
+  className = ''
+}: {
+  variant?: LeafVariant;
+  className?: string;
+}) {
+  return (
+    <svg
+      viewBox="0 0 120 120"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+      className={className}
+    >
+      {variant === 'olive' && (
+        <>
+          <path
+            vectorEffect="non-scaling-stroke"
+            d="M24 96 C38 82, 46 64, 54 46 C62 28, 78 18, 96 14 C94 34, 86 52, 72 68 C58 84, 42 88, 28 84"
+          />
+          <path vectorEffect="non-scaling-stroke" d="M18 102 C36 84, 58 58, 92 18" />
+          <path vectorEffect="non-scaling-stroke" d="M51 64 C54 55, 60 50, 68 47" opacity="0.65" />
+          <path vectorEffect="non-scaling-stroke" d="M62 50 C59 42, 61 36, 65 30" opacity="0.55" />
+        </>
+      )}
+      {variant === 'teardrop' && (
+        <>
+          <path
+            vectorEffect="non-scaling-stroke"
+            d="M30 92 C24 68, 36 40, 62 24 C74 17, 86 16, 94 18 C92 34, 86 52, 74 68 C60 86, 44 92, 30 92 Z"
+          />
+          <path vectorEffect="non-scaling-stroke" d="M20 104 C38 82, 62 52, 91 20" />
+          <path vectorEffect="non-scaling-stroke" d="M46 72 C46 62, 50 56, 56 50" opacity="0.6" />
+          <path vectorEffect="non-scaling-stroke" d="M61 55 C66 56, 72 54, 78 49" opacity="0.6" />
+        </>
+      )}
+      {variant === 'sprig' && (
+        <>
+          <path vectorEffect="non-scaling-stroke" d="M22 104 C38 82, 54 56, 76 22" />
+          <path
+            vectorEffect="non-scaling-stroke"
+            d="M46 70 C36 52, 42 32, 60 22 C60 40, 56 56, 46 70 Z"
+          />
+          <path
+            vectorEffect="non-scaling-stroke"
+            d="M56 54 C70 46, 86 46, 98 54 C84 64, 68 64, 56 54 Z"
+          />
+        </>
+      )}
+    </svg>
+  );
+}
+
 export default function App() {
   // Navigation & Active Section Tracking
   const [selectedColor, setSelectedColor] = useState<ColorKey>('sage');
@@ -1563,7 +1622,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#F6F1E7] text-[#373D34] flex flex-col font-sans selection:bg-[#758870] selection:text-white">
+    <div className="min-h-screen overflow-x-clip bg-[#F6F1E7] text-[#373D34] flex flex-col font-sans selection:bg-[#758870] selection:text-white">
       {/* Subtle 1px Outer Margin Frame Lines (Desktop Only, 15~20% Opacity) */}
       <div aria-hidden="true" className="hidden lg:block pointer-events-none fixed inset-y-0 left-3 xl:left-7 w-px bg-[#758870]/20 z-10" />
       <div aria-hidden="true" className="hidden lg:block pointer-events-none fixed inset-y-0 left-5 xl:left-11 w-px bg-[#758870]/15 z-10" />
@@ -1651,6 +1710,14 @@ export default function App() {
           ref={canvasRef}
           className="absolute inset-0 w-full h-full pointer-events-none opacity-85 z-0"
         />
+
+        {/* Minimal Single-Line Leaf Accent (Background Layer) */}
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden z-0">
+          <MinimalLeafSvg
+            variant="olive"
+            className="absolute top-24 -right-9 sm:-right-6 xl:right-6 w-[124px] h-[124px] sm:w-[168px] sm:h-[168px] lg:w-[200px] lg:h-[200px] text-[#758870] opacity-[0.09] rotate-[16deg]"
+          />
+        </div>
 
         <div className="relative z-10 max-w-6xl mx-auto px-6 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Hero Copy */}
@@ -1745,8 +1812,18 @@ export default function App() {
       </section>
 
       {/* ================= SECTION 2: CRAFTSMANSHIP & UTILITY ================= */}
-      <section id="concept" className="py-24 bg-white/50 border-y border-[#373D34]/10">
-        <div className="max-w-6xl mx-auto px-6">
+      <section id="concept" className="relative py-24 bg-white/50 border-y border-[#373D34]/10">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden z-0">
+          <MinimalLeafSvg
+            variant="teardrop"
+            className="absolute top-12 -left-10 sm:-left-6 xl:left-4 w-[122px] h-[122px] sm:w-[164px] sm:h-[164px] lg:w-[196px] lg:h-[196px] text-[#758870] opacity-[0.11] -rotate-[18deg]"
+          />
+          <MinimalLeafSvg
+            variant="sprig"
+            className="absolute bottom-10 -right-10 sm:-right-6 xl:right-5 w-[128px] h-[128px] sm:w-[172px] sm:h-[172px] lg:w-[208px] lg:h-[208px] text-[#A39278] opacity-[0.12] rotate-[24deg]"
+          />
+        </div>
+        <div className="relative z-10 max-w-6xl mx-auto px-6">
           {/* Section Header */}
           <div className="max-w-2xl mx-auto text-center space-y-4 break-keep mb-16">
             <div className="w-10 h-px bg-[#758870]/25 mx-auto" />
@@ -1825,8 +1902,14 @@ export default function App() {
       </section>
 
       {/* ================= SECTION 3: INTERACTIVE COLOR COLLECTION ================= */}
-      <section id="colors" className="py-24">
-        <div className="max-w-6xl mx-auto px-6">
+      <section id="colors" className="relative py-24">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden z-0">
+          <MinimalLeafSvg
+            variant="olive"
+            className="absolute top-16 -right-9 sm:-right-6 xl:right-5 w-[124px] h-[124px] sm:w-[168px] sm:h-[168px] lg:w-[204px] lg:h-[204px] text-[#758870] opacity-[0.10] rotate-[14deg]"
+          />
+        </div>
+        <div className="relative z-10 max-w-6xl mx-auto px-6">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             {/* Left: Real Product Rendering Viewport with 0.3s Opacity Transition */}
             <div className="lg:col-span-6 flex flex-col items-center justify-center bg-white/60 p-8 sm:p-12 rounded-3xl border border-[#373D34]/10 shadow-sm">
@@ -1908,8 +1991,18 @@ export default function App() {
       </section>
 
       {/* ================= SECTION 3.5: CRAFT YOUR SLOWAVE STUDIO ================= */}
-      <section id="craft" className="py-24 bg-[#F6F1E7] border-t border-[#373D34]/10">
-        <div className="max-w-6xl mx-auto px-6">
+      <section id="craft" className="relative py-24 bg-[#F6F1E7] border-t border-[#373D34]/10">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden z-0">
+          <MinimalLeafSvg
+            variant="sprig"
+            className="absolute top-20 -left-10 sm:-left-6 xl:left-4 w-[126px] h-[126px] sm:w-[170px] sm:h-[170px] lg:w-[205px] lg:h-[205px] text-[#A39278] opacity-[0.11] -rotate-[20deg]"
+          />
+          <MinimalLeafSvg
+            variant="teardrop"
+            className="absolute bottom-20 -right-10 sm:-right-6 xl:right-4 w-[126px] h-[126px] sm:w-[172px] sm:h-[172px] lg:w-[210px] lg:h-[210px] text-[#758870] opacity-[0.10] rotate-[26deg]"
+          />
+        </div>
+        <div className="relative z-10 max-w-6xl mx-auto px-6">
           {/* Section Header */}
           <div className="max-w-3xl mx-auto text-center space-y-3 break-keep mb-14">
             <div className="w-10 h-px bg-[#758870]/25 mx-auto mb-1" />
@@ -2445,8 +2538,18 @@ export default function App() {
       </section>
 
       {/* ================= SECTION 4: SUSTAINABILITY & AI CARE GUIDE ================= */}
-      <section id="sustainability" className="py-24 bg-white/50 border-y border-[#373D34]/10">
-        <div className="max-w-6xl mx-auto px-6">
+      <section id="sustainability" className="relative py-24 bg-white/50 border-y border-[#373D34]/10">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden z-0">
+          <MinimalLeafSvg
+            variant="olive"
+            className="absolute top-16 -right-10 sm:-right-6 xl:right-5 w-[124px] h-[124px] sm:w-[168px] sm:h-[168px] lg:w-[202px] lg:h-[202px] text-[#758870] opacity-[0.11] rotate-[18deg]"
+          />
+          <MinimalLeafSvg
+            variant="teardrop"
+            className="absolute bottom-16 -left-10 sm:-left-6 xl:left-4 w-[124px] h-[124px] sm:w-[168px] sm:h-[168px] lg:w-[204px] lg:h-[204px] text-[#A39278] opacity-[0.11] -rotate-[24deg]"
+          />
+        </div>
+        <div className="relative z-10 max-w-6xl mx-auto px-6">
           {/* Section Header with Anti-Greenwashing Statement */}
           <div className="max-w-3xl mx-auto text-center space-y-4 break-keep mb-16">
             <div className="w-10 h-px bg-[#758870]/25 mx-auto" />
@@ -2778,8 +2881,14 @@ export default function App() {
       </section>
 
       {/* ================= SECTION 4.5: SLOWAVE REFURBISH STUDIO ================= */}
-      <section id="refurbish" className="py-24 bg-white/55 border-b border-[#373D34]/10">
-        <div className="max-w-6xl mx-auto px-6">
+      <section id="refurbish" className="relative py-24 bg-white/55 border-b border-[#373D34]/10">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden z-0">
+          <MinimalLeafSvg
+            variant="sprig"
+            className="absolute top-20 -left-10 sm:-left-6 xl:left-4 w-[126px] h-[126px] sm:w-[170px] sm:h-[170px] lg:w-[204px] lg:h-[204px] text-[#758870] opacity-[0.10] -rotate-[14deg]"
+          />
+        </div>
+        <div className="relative z-10 max-w-6xl mx-auto px-6">
           {/* Section Header */}
           <div className="max-w-3xl mx-auto text-center space-y-4 break-keep mb-14">
             <div className="w-10 h-px bg-[#758870]/25 mx-auto" />
@@ -2932,8 +3041,14 @@ export default function App() {
       </section>
 
       {/* ================= SECTION 4.8: REVIEWS & ARCHIVE CAROUSEL ================= */}
-      <section id="reviews" className="py-24 bg-[#EFE9DC]/65 border-b border-[#373D34]/10 overflow-hidden">
-        <div className="max-w-6xl mx-auto px-6">
+      <section id="reviews" className="relative py-24 bg-[#EFE9DC]/65 border-b border-[#373D34]/10 overflow-hidden">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden z-0">
+          <MinimalLeafSvg
+            variant="teardrop"
+            className="absolute top-12 -right-9 sm:-right-6 xl:right-5 w-[122px] h-[122px] sm:w-[164px] sm:h-[164px] lg:w-[196px] lg:h-[196px] text-[#A39278] opacity-[0.11] rotate-[20deg]"
+          />
+        </div>
+        <div className="relative z-10 max-w-6xl mx-auto px-6">
           {/* Header with Right-Top Circular Controls */}
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 break-keep">
             <div className="space-y-3 max-w-2xl">
@@ -3045,8 +3160,14 @@ export default function App() {
       </section>
 
       {/* ================= SECTION 4.9: LOCATION & DIRECTIONS ================= */}
-      <section id="location" className="py-24 bg-[#F6F1E7] border-b border-[#373D34]/10 break-keep">
-        <div className="max-w-5xl mx-auto px-6 space-y-10">
+      <section id="location" className="relative py-24 bg-[#F6F1E7] border-b border-[#373D34]/10 break-keep">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden z-0">
+          <MinimalLeafSvg
+            variant="olive"
+            className="absolute top-14 -left-10 sm:-left-6 xl:left-4 w-[122px] h-[122px] sm:w-[166px] sm:h-[166px] lg:w-[198px] lg:h-[198px] text-[#758870] opacity-[0.10] -rotate-[18deg]"
+          />
+        </div>
+        <div className="relative z-10 max-w-5xl mx-auto px-6 space-y-10">
           <div className="text-center space-y-3">
             <div className="w-10 h-px bg-[#758870]/25 mx-auto mb-1" />
             <span className="block text-xs font-bold text-[#758870] tracking-widest uppercase">
@@ -3097,8 +3218,14 @@ export default function App() {
       </section>
 
       {/* ================= SECTION 5: ORDER & PURCHASE SIMULATION ================= */}
-      <section id="shop" className="py-24">
-        <div className="max-w-4xl mx-auto px-6">
+      <section id="shop" className="relative py-24">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden z-0">
+          <MinimalLeafSvg
+            variant="sprig"
+            className="absolute bottom-14 -right-9 sm:-right-6 xl:right-5 w-[124px] h-[124px] sm:w-[168px] sm:h-[168px] lg:w-[202px] lg:h-[202px] text-[#758870] opacity-[0.11] rotate-[16deg]"
+          />
+        </div>
+        <div className="relative z-10 max-w-4xl mx-auto px-6">
           <div className="text-center space-y-3 mb-12 break-keep">
             <div className="w-10 h-px bg-[#758870]/25 mx-auto mb-1" />
             <span className="block text-xs font-bold text-[#758870] tracking-widest uppercase">
